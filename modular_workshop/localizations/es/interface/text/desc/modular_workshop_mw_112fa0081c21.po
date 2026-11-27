@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "desc/entity/mw_112fa0081c21"
+msgid "X10A"
+msgstr "X10A"
+
+msgctxt "desc/squad/mw_112fa0081c21"
+msgid "X10A"
+msgstr "X10A"

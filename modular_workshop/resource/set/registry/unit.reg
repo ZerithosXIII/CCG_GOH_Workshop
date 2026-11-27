@@ -2635,4 +2635,8 @@
 {"mw_4f19228e2cb4"
 		{vehicle_view "t35"}
 	}
+
+{"mw_112fa0081c21"
+		{vehicle_view "stuart5"}
+	}
 }

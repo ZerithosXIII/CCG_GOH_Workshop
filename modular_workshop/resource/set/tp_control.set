@@ -1901,6 +1901,42 @@
 		{camera "zoom4"}
 	}
 }
+
+{"mw_112fa0081c21"
+			{clip
+				{viewMin		-20	}	; camera rotate upward limit (looking down)
+				{viewMax		30	}	; camera rotate downward limit (looking up)
+				{distanceMin	200	}	; camera min distance from object. value / 20 = meters
+				{distanceMax	350	}	; camera max distance from object. value / 20 = meters
+			}
+			{level ;0
+				{linkBone "basis" }
+				{faroffset 0 0 60 }
+				{nearoffset 0 0 65 }
+				{camera "zoom1" }
+				;{hide_hitmarker 1}
+				{blur_strength 2}
+				{disable_fow 0}
+			}
+			{level ;1
+				{zoom}
+				{vision_modes_active }
+				{vignette "/texture/common/environment/lens_effects/zoom_vignette_vehicle_01"}
+				{blur_mask "/texture/common/environment/lens_effects/zoom_vignette_vehicle_01_mask"}
+				{refraction_mask "/texture/common/environment/lens_effects/zoom_vignette_vehicle_01_bp"}
+				{lens_dirt_mask "/texture/common/environment/lens_effects/dirty_lens_scope_01"}
+				{distance 50 }
+				{distanceSet 0 }
+				{delta 0}
+				{offset 80 -3 45}
+				{camera "zoom2"}
+				{ManualAccuracyZoom}
+				{blur_strength 3}
+				{disable_fow 0}
+				{no_grain}
+				{no_rim_light}
+			}
+		}
 }
 	{human
 		;{disabled}
