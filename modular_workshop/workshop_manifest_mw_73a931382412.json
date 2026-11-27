@@ -1,0 +1,3505 @@
+{
+  "schema": 1,
+  "id": "mw_73a931382412",
+  "display_name": "OT-34-107",
+  "mod_id": "modular_workshop",
+  "active_sources": [
+    {
+      "id": "vanilla",
+      "name": "Gates of Hell",
+      "root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+      "description": "",
+      "version": "build:26734796",
+      "require": [],
+      "priority": 0,
+      "fingerprint": "9abce7307262a5b774900599693a3341dc21bb252cdba09592c272cb87686d0c"
+    },
+    {
+      "id": "conquerklayn",
+      "name": "Conquest Klayn Mode",
+      "root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+      "description": "Conquest w lower enemy counts + factions unlocked",
+      "version": "b04966977d3ec1c7",
+      "require": [],
+      "priority": 1,
+      "fingerprint": "6d748fd134f8ad765ef32d5e794fb85d3d58cd73e1322cdcaa8cd2e083a93836"
+    },
+    {
+      "id": "modular_workshop",
+      "name": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+      "root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+      "description": "Vehículos: YaG-10 2-4; X1A [WW2 2026]; X10A; X1A2 Prototype; M21 Jackrabbit; BA-AAA; IS-130E [SOV 2 2026]; M4E2 'Narwhal' [WW2 2026]; T-35 Flakturm; 76mm GMC M18 'Denny's'; X1A3; OT-34-100 [WW2 2026]; T-1300; SU-75; M5/85; y 8 más. Cargar después de: Conquest Klayn Mode, Target, Infantry, COAX!, Uma poi. Cursed Workshop 0.12.12.",
+      "version": "5744002995ea8033",
+      "require": [],
+      "priority": 2,
+      "fingerprint": "81d301e00e72013cdf98c67bfdecf7ed8dffb1324af032c7a23c9c31d395ed1e"
+    }
+  ],
+  "source_order": [
+    "vanilla",
+    "conquerklayn",
+    "modular_workshop"
+  ],
+  "recipient": {
+    "id": "t3485_44_flame",
+    "label": "OT-34-85 (Flame)",
+    "kind": "tank_medium",
+    "props": [
+      "medium",
+      "vision_lev04",
+      "muzzle_85mm_93mm",
+      "diesel",
+      "flame",
+      "sq_flame"
+    ],
+    "definition_path": "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.def",
+    "model_path": "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.mdl",
+    "extension_path": "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44.ext",
+    "extension_paths": [
+      "properties/tank.ext",
+      "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44.ext"
+    ],
+    "origin": "Gates of Hell",
+    "source_id": "vanilla",
+    "version": "build:26734796",
+    "files": [
+      "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.def",
+      "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.mdl",
+      "properties/tank.ext",
+      "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44.ext"
+    ],
+    "provenance": {
+      "path": "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.def",
+      "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+      "origin": "Gates of Hell",
+      "source_id": "vanilla",
+      "version": "build:26734796",
+      "size": 3496,
+      "priority": 0,
+      "physical_path": null,
+      "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\entity\\-vehicle.pak",
+      "archive_member": "-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.def",
+      "crc": 711139312,
+      "modified_ns": null
+    }
+  },
+  "donor": {
+    "id": "t3485_44_flame",
+    "label": "OT-34-85 (Flame)",
+    "kind": "tank_medium",
+    "props": [
+      "medium",
+      "vision_lev04",
+      "muzzle_85mm_93mm",
+      "diesel",
+      "flame",
+      "sq_flame"
+    ],
+    "definition_path": "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.def",
+    "model_path": "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.mdl",
+    "extension_path": "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44.ext",
+    "extension_paths": [
+      "properties/tank.ext",
+      "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44.ext"
+    ],
+    "origin": "Gates of Hell",
+    "source_id": "vanilla",
+    "version": "build:26734796",
+    "files": [
+      "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.def",
+      "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.mdl",
+      "properties/tank.ext",
+      "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44.ext"
+    ],
+    "provenance": {
+      "path": "entity/-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.def",
+      "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+      "origin": "Gates of Hell",
+      "source_id": "vanilla",
+      "version": "build:26734796",
+      "size": 3496,
+      "priority": 0,
+      "physical_path": null,
+      "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\entity\\-vehicle.pak",
+      "archive_member": "-vehicle/ussr/tank_medium/t3485_44/t3485_44_flame.def",
+      "crc": 711139312,
+      "modified_ns": null
+    }
+  },
+  "roster_source": "set/multiplayer/units/conquest/units_rus.set",
+  "registration_source_hashes": [
+    {
+      "path": "set/multiplayer/units/roster_conquest.set",
+      "sha256": "45a642bb628d165a272cd121fc5fcf55b0665fd2f9b56d141f6e2a73ac0f87dc",
+      "source": {
+        "path": "set/multiplayer/units/roster_conquest.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+        "origin": "Gates of Hell",
+        "source_id": "vanilla",
+        "version": "build:26734796",
+        "size": 1310,
+        "priority": 0,
+        "physical_path": null,
+        "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+        "archive_member": "set/multiplayer/units/roster_conquest.set",
+        "crc": 1876416144,
+        "modified_ns": null
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/settings.set",
+      "sha256": "195b9cf743ef0af3087082a3e258ef28b53e0d6c9733b99833adbffb259c8499",
+      "source": {
+        "path": "set/multiplayer/units/conquest/settings.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+        "origin": "Gates of Hell",
+        "source_id": "vanilla",
+        "version": "build:26734796",
+        "size": 21731,
+        "priority": 0,
+        "physical_path": null,
+        "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+        "archive_member": "set/multiplayer/units/conquest/settings.set",
+        "crc": 3942472197,
+        "modified_ns": null
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/settings_inf.set",
+      "sha256": "7652e9eb2a5dc395bea72b40b2010546f7fe0dab469ea1aa78d2a7804eceaa34",
+      "source": {
+        "path": "set/multiplayer/units/conquest/settings_inf.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+        "origin": "Gates of Hell",
+        "source_id": "vanilla",
+        "version": "build:26734796",
+        "size": 2624,
+        "priority": 0,
+        "physical_path": null,
+        "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+        "archive_member": "set/multiplayer/units/conquest/settings_inf.set",
+        "crc": 1677275195,
+        "modified_ns": null
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/inf_ger.set",
+      "sha256": "ef80aae3a30b5092410ada591cd3618ce1fd241550d405037959590aed7601ab",
+      "source": {
+        "path": "set/multiplayer/units/conquest/inf_ger.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+        "origin": "Conquest Klayn Mode",
+        "source_id": "conquerklayn",
+        "version": "b04966977d3ec1c7",
+        "size": 36074,
+        "priority": 1,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn\\resource\\set\\multiplayer\\units\\conquest\\inf_ger.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742518000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/inf_rus.set",
+      "sha256": "4edd86d11a89cbf417b83336960abca244269006d56399d14e40929e6b6e2938",
+      "source": {
+        "path": "set/multiplayer/units/conquest/inf_rus.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+        "origin": "Conquest Klayn Mode",
+        "source_id": "conquerklayn",
+        "version": "b04966977d3ec1c7",
+        "size": 32491,
+        "priority": 1,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn\\resource\\set\\multiplayer\\units\\conquest\\inf_rus.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742518000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/inf_fin.set",
+      "sha256": "51d228fef80d3bb3b3fae77bf73ab44b28c5da8ab97f21fcf3b08e45176ec44b",
+      "source": {
+        "path": "set/multiplayer/units/conquest/inf_fin.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+        "origin": "Conquest Klayn Mode",
+        "source_id": "conquerklayn",
+        "version": "b04966977d3ec1c7",
+        "size": 38585,
+        "priority": 1,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn\\resource\\set\\multiplayer\\units\\conquest\\inf_fin.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742518000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/inf_usa.set",
+      "sha256": "64255aa73768997f014bee9c1faab7ec3e556ad7a7a7f910e57dd289fdd80aca",
+      "source": {
+        "path": "set/multiplayer/units/conquest/inf_usa.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+        "origin": "Conquest Klayn Mode",
+        "source_id": "conquerklayn",
+        "version": "b04966977d3ec1c7",
+        "size": 59868,
+        "priority": 1,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn\\resource\\set\\multiplayer\\units\\conquest\\inf_usa.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742518000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/inf_eng.set",
+      "sha256": "ead0bf486435c5a17870807492cb19de00ec9fd02b8d9459cc7bc9dc8e30e8a5",
+      "source": {
+        "path": "set/multiplayer/units/conquest/inf_eng.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+        "origin": "Gates of Hell",
+        "source_id": "vanilla",
+        "version": "build:26734796",
+        "size": 51447,
+        "priority": 0,
+        "physical_path": null,
+        "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+        "archive_member": "set/multiplayer/units/conquest/inf_eng.set",
+        "crc": 14100807,
+        "modified_ns": null
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/units_rus.set",
+      "sha256": "b29f5aca0722e0f94a325085c0cd9cd72edacbec028e8e1862990723774660e9",
+      "source": {
+        "path": "set/multiplayer/units/conquest/units_rus.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+        "origin": "Conquest Klayn Mode",
+        "source_id": "conquerklayn",
+        "version": "b04966977d3ec1c7",
+        "size": 40392,
+        "priority": 1,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn\\resource\\set\\multiplayer\\units\\conquest\\units_rus.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742518000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/units_ger.set",
+      "sha256": "549b0bf5090c75685d5bfa5835e8c689007f51d3d97032cf494fbe03da9162fc",
+      "source": {
+        "path": "set/multiplayer/units/conquest/units_ger.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+        "origin": "Conquest Klayn Mode",
+        "source_id": "conquerklayn",
+        "version": "b04966977d3ec1c7",
+        "size": 39619,
+        "priority": 1,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn\\resource\\set\\multiplayer\\units\\conquest\\units_ger.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742518000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/units_fin.set",
+      "sha256": "575b475b20776c368eb7b9875ef3597ed24b755538b1a2756fec78a32f9b16e6",
+      "source": {
+        "path": "set/multiplayer/units/conquest/units_fin.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+        "origin": "Conquest Klayn Mode",
+        "source_id": "conquerklayn",
+        "version": "b04966977d3ec1c7",
+        "size": 33076,
+        "priority": 1,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn\\resource\\set\\multiplayer\\units\\conquest\\units_fin.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742518000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/units_usa.set",
+      "sha256": "188e8fbe87e1af2b7f39d000a81bbed2d69a7cf984b8990b2df735551779d3d4",
+      "source": {
+        "path": "set/multiplayer/units/conquest/units_usa.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn",
+        "origin": "Conquest Klayn Mode",
+        "source_id": "conquerklayn",
+        "version": "b04966977d3ec1c7",
+        "size": 39767,
+        "priority": 1,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\conquerklayn\\resource\\set\\multiplayer\\units\\conquest\\units_usa.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742518000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/conquest/units_eng.set",
+      "sha256": "68b2de7d91b52652d3990d46df96e00fee8d3ead6defcf92a15cc2158161559c",
+      "source": {
+        "path": "set/multiplayer/units/conquest/units_eng.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+        "origin": "Gates of Hell",
+        "source_id": "vanilla",
+        "version": "build:26734796",
+        "size": 53814,
+        "priority": 0,
+        "physical_path": null,
+        "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+        "archive_member": "set/multiplayer/units/conquest/units_eng.set",
+        "crc": 2252978720,
+        "modified_ns": null
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_0ef04b0ad273.set",
+      "sha256": "c2f45ba3dff501d87ba8395648622d62e32d101bd86115b3f27db48762c0f0af",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_0ef04b0ad273.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_0ef04b0ad273.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/_reserves.set",
+      "sha256": "2dfe20500dccd733c9941fbdd45d25e74491d26a1dcb0436d3b00d634e056c14",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/_reserves.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 1073,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\_reserves.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_11d995df9c18.set",
+      "sha256": "f2f87363679a2ec93c1e8a69cb9a3fe54f0b3665a5c35551aa581ad7b7bb7bec",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_11d995df9c18.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 396,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_11d995df9c18.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_19323bd73bea.set",
+      "sha256": "12da7eb77babe2fb8d440eb6746b9a43b7230ad2471d6aa5924a235e0434cc7f",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_19323bd73bea.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 462,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_19323bd73bea.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_27decf8ccc1b.set",
+      "sha256": "c518dc95e3080b9be0caf83d7974882ecf143ef767fa7d3ae2f9869506b05310",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_27decf8ccc1b.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 471,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_27decf8ccc1b.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_292cb7fb75bd.set",
+      "sha256": "90c31ec8e6224709d980bc5155905fd2b73d9b184c6fc9885d66de46de1f2d42",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_292cb7fb75bd.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_292cb7fb75bd.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_3276e59f8199.set",
+      "sha256": "9b9cfb537cd130479bb4e03b3065cda0c6b5ba0069e56d01769fcbe7eb6ea4ea",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_3276e59f8199.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_3276e59f8199.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_3609a9ce7ec0.set",
+      "sha256": "d6bd00bf3c952ce4abb6209916eecf39397073bb7908abc1b694a1dbcf26c43f",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_3609a9ce7ec0.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 482,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_3609a9ce7ec0.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_4ab2bb47016f.set",
+      "sha256": "a9a49a7f39f6c364b32e0d945c00287ed3f1dc881c7a322fed6eee00eedb31df",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_4ab2bb47016f.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 460,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_4ab2bb47016f.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_696ec999ad5f.set",
+      "sha256": "80cbf081908efa7f657692ff71fd791624d2b848235b3fbb39b4dce9a864ebff",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_696ec999ad5f.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_696ec999ad5f.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_781c6fcf0720.set",
+      "sha256": "4f0991e4ae149a183415af5422ccb1dfc447f6521544280dcf5f97b4975ffc40",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_781c6fcf0720.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_781c6fcf0720.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_8416aa9bc364.set",
+      "sha256": "483ff10968c0215a79dd494dd5e7656ab17c282b1e2b23af19f05bd2a80d3f36",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_8416aa9bc364.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_8416aa9bc364.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_9339f107e4e8.set",
+      "sha256": "adfd3b90953973f63b459775b2d40adff9405282ef37f4e15f9c98f5081739a3",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_9339f107e4e8.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_9339f107e4e8.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_b14a2602a1b1.set",
+      "sha256": "e407a7c673756740b78400852ab9cbfdce599bb716ca90142f4dddcea7ced59b",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_b14a2602a1b1.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 462,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_b14a2602a1b1.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_bb728f966583.set",
+      "sha256": "898bfe1850a3061adf4b6580def786e6d24f6c25fc025d151c567634e0271f02",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_bb728f966583.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_bb728f966583.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_e0dcc79a529a.set",
+      "sha256": "601b072d7e7aaf650cc6a5663d3e046ddc68f275cbe66c9e29bf488afc1e026c",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_e0dcc79a529a.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 480,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_e0dcc79a529a.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_e59f40e33576.set",
+      "sha256": "3d231995ae2de8ae19ec2b6caedc3805f97c6612fbd8c99ef9f6b449dacebc10",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_e59f40e33576.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 479,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_e59f40e33576.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_e5ee481f8031.set",
+      "sha256": "0ca611ffe515a28bd6fb718d8993c494e38fd1435ad6722f9e1499c8860da7fd",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_e5ee481f8031.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 396,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_e5ee481f8031.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_525623e71a54.set",
+      "sha256": "d4293b5c1f65397bb3d6730fceaf8257fdf84e929d45696776a07ba9d459fe83",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_525623e71a54.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 460,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_525623e71a54.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_216206709f0f.set",
+      "sha256": "6343aa5e272f5820169173cdffb1d0a169a4030b3569fe165adf67877bdffdf6",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_216206709f0f.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 435,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_216206709f0f.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_09d3124170e4.set",
+      "sha256": "b86f81ef141867e028a5bb5bfe14e77ae0b691eac8e6022b7354f8dbd65d82f0",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_09d3124170e4.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 438,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_09d3124170e4.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_314a4d507791.set",
+      "sha256": "24075ec1ee494997e1c33227b6b79942b8abe92d88fb9772a261c9cecc78b06d",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_314a4d507791.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 461,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_314a4d507791.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_4f19228e2cb4.set",
+      "sha256": "01a4e3b0ce8f3e931951d9fa1c2c160bc133af18bcf370fac9dd3f488c1a460d",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_4f19228e2cb4.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 461,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_4f19228e2cb4.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    },
+    {
+      "path": "set/multiplayer/units/modular_workshop/mw_112fa0081c21.set",
+      "sha256": "6b15daf78b7f312d24156f475e6925cbe3201d11aece0a0e6ad99409641476a8",
+      "source": {
+        "path": "set/multiplayer/units/modular_workshop/mw_112fa0081c21.set",
+        "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+        "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+        "source_id": "modular_workshop",
+        "version": "5744002995ea8033",
+        "size": 468,
+        "priority": 2,
+        "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\multiplayer\\units\\modular_workshop\\mw_112fa0081c21.set",
+        "archive_path": null,
+        "archive_member": null,
+        "crc": null,
+        "modified_ns": 1795742522000000000
+      }
+    }
+  ],
+  "sound_authority": {
+    "chassis": "set/interaction_entity/tank/tank-specifics.inc",
+    "turret": "set/interaction_entity/tank/tank-specifics.inc",
+    "weapon_playback": "vehicle_event",
+    "native_weapons": [],
+    "diagnostics": [],
+    "source_hashes": [
+      {
+        "path": "set/interaction_entity/entity.set",
+        "sha256": "20b0ce2bad5bc08e848333a2121d85b9506c54c1e6d64ec7d3afe3649626f429",
+        "source": {
+          "path": "set/interaction_entity/entity.set",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 1408,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/entity.set",
+          "crc": 2565053536,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/vehicle/animation-defines.inc",
+        "sha256": "beaa6714fac95db912dee5a16b1ac620b54c316cd3007426ba1dfb375fae65b0",
+        "source": {
+          "path": "set/interaction_entity/vehicle/animation-defines.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 887,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/vehicle/animation-defines.inc",
+          "crc": 156560786,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/debug.inc",
+        "sha256": "9bf43cadcb289a95720dc3b43db90087b6824ecbe85af843c478ccc0f6414bd4",
+        "source": {
+          "path": "set/interaction_entity/debug.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 132,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/debug.inc",
+          "crc": 1400820507,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/generic.inc",
+        "sha256": "fa3776da9070022fca04f398a994ebd73ebce6ab3493640ff48c97421f391eaf",
+        "source": {
+          "path": "set/interaction_entity/generic.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 67472,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/generic.inc",
+          "crc": 3821042289,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/dummy.inc",
+        "sha256": "ee4ad6104198a067ae8d36e78451bb203357e8cc459f00627461ccd357d0288c",
+        "source": {
+          "path": "set/interaction_entity/dummy.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 43143,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/dummy.inc",
+          "crc": 849149054,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/explosive.inc",
+        "sha256": "0ec16d4e0e8fe0d213cef4873e282b7656a266bf848f276f223ff233995df71f",
+        "source": {
+          "path": "set/interaction_entity/explosive.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 33126,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/explosive.inc",
+          "crc": 1107988355,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/grenade.inc",
+        "sha256": "fe2fb9f281236f8ca192c3653f8828999497585c70bf85a1646bf5a434571b8d",
+        "source": {
+          "path": "set/interaction_entity/grenade.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 15907,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/grenade.inc",
+          "crc": 4002809928,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/flora.inc",
+        "sha256": "67752a1a60e9b19729214f563de1f4cce4e2d5dcc641915ea0b20dca95713064",
+        "source": {
+          "path": "set/interaction_entity/flora.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 18041,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/flora.inc",
+          "crc": 125501483,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/fauna.inc",
+        "sha256": "1477c08725c6a45090ef75d435ec26d0a61091d2128eb40dfe4c1dacc96b6840",
+        "source": {
+          "path": "set/interaction_entity/fauna.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 8517,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/fauna.inc",
+          "crc": 2354427675,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/human.inc",
+        "sha256": "e000fcef284f228d0fb36830ccde8e0e02c62c65c9c0c74205710a4353716794",
+        "source": {
+          "path": "set/interaction_entity/human.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 37929,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/human.inc",
+          "crc": 3738203511,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/weapons-defines.inc",
+        "sha256": "330d72d0956817988bce79bfd07325119a9f19115f4cb7474105bfb5638086d7",
+        "source": {
+          "path": "set/interaction_entity/weapons-defines.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 25172,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/weapons-defines.inc",
+          "crc": 3498978614,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/icon.inc",
+        "sha256": "344175cbfba1d24e7854bead5ea575d77892b73871d46a3541f5ed4fa35527b1",
+        "source": {
+          "path": "set/interaction_entity/icon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 2299,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/icon.inc",
+          "crc": 2436381417,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/tank/sound-defines.inc",
+        "sha256": "8e47b349194bb1f4400a4b40d59761be12c0f89b79781a1a55131925d38743d3",
+        "source": {
+          "path": "set/interaction_entity/tank/sound-defines.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 63611,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/tank/sound-defines.inc",
+          "crc": 2152697484,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/vehicle/vehicle-main.inc",
+        "sha256": "855f2f980870e952fecb17fd1d668385fcd3f6392cbc3fd13526350239525283",
+        "source": {
+          "path": "set/interaction_entity/vehicle/vehicle-main.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 49004,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/vehicle/vehicle-main.inc",
+          "crc": 4141120850,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/vehicle/car-main.inc",
+        "sha256": "3bd9d1e2ab20c1ddc29791eedf2714a65bfb94758b1221f44fbec50203642a49",
+        "source": {
+          "path": "set/interaction_entity/vehicle/car-main.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 54189,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/vehicle/car-main.inc",
+          "crc": 3012263421,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/vehicle/moto.inc",
+        "sha256": "69d9b1b09c4ccf149cd0dcc390ab0ded338b947b0ba07b2c83dd924181248181",
+        "source": {
+          "path": "set/interaction_entity/vehicle/moto.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 12698,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/vehicle/moto.inc",
+          "crc": 2700937370,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/tank/tank-main.inc",
+        "sha256": "05953aa2a2c95b5d59856cc9105deaa3bc12f4f0c25d8fc78cb6ce53604ad221",
+        "source": {
+          "path": "set/interaction_entity/tank/tank-main.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 67055,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/tank/tank-main.inc",
+          "crc": 3893541143,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/tank/tank-specifics.inc",
+        "sha256": "6bcc7dde4f9f7a0d7c7bd3b173e23a26e683ed234e9e5456893fd3b834b4e535",
+        "source": {
+          "path": "set/interaction_entity/tank/tank-specifics.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 121114,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/tank/tank-specifics.inc",
+          "crc": 1019011758,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/cannon.inc",
+        "sha256": "a6e50c4a56e9450d1114f645216736729d58e596b27ab574556d58889aab6ce4",
+        "source": {
+          "path": "set/interaction_entity/cannon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 99992,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/cannon.inc",
+          "crc": 2123303488,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/airborne.inc",
+        "sha256": "f65c8c290f130f9d0ee425b6c3840fa814ec6555f5060c3149862afa80a43c7b",
+        "source": {
+          "path": "set/interaction_entity/airborne.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 62694,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/airborne.inc",
+          "crc": 1809158977,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/marine.inc",
+        "sha256": "516f130157b503aabc8b1f6bc1929359bbd22b23f7e3cf6319938bef1914b780",
+        "source": {
+          "path": "set/interaction_entity/marine.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 41536,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/marine.inc",
+          "crc": 384785781,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/railway.inc",
+        "sha256": "1ac4f001390fe6508c9fe1f26041d72ca26db1cbb4f2795d4b5bddebb7d25259",
+        "source": {
+          "path": "set/interaction_entity/railway.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 20140,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/railway.inc",
+          "crc": 3055740480,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/dogs.inc",
+        "sha256": "72337c7803ad2cae7d15b43c2c57adc6a1ca0f681474ce65638a430b62bfd799",
+        "source": {
+          "path": "set/interaction_entity/dogs.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 1657,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/dogs.inc",
+          "crc": 3886585382,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/skirmish.inc",
+        "sha256": "ee624ab1d3b75d451611dd412667fabfe51463dc8376cbbe3aa40c7cf0cf8f7a",
+        "source": {
+          "path": "set/interaction_entity/skirmish.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 1940,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/skirmish.inc",
+          "crc": 3401640256,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/stuff.inc",
+        "sha256": "e59f50e986dcbf34ff9bc4cd472aa025f5d25f3ff2c091ca762899a5b624d37b",
+        "source": {
+          "path": "set/interaction_entity/stuff.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 53852,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/stuff.inc",
+          "crc": 1598117714,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/multiplayer.inc",
+        "sha256": "fb3fb633c1918f41a856d16dedf02cc92e9b925c637007c374ea0f0ef436c2ea",
+        "source": {
+          "path": "set/interaction_entity/multiplayer.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 6074,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/multiplayer.inc",
+          "crc": 918884270,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/muzzle.inc",
+        "sha256": "e753afe7d947e385182e313556deb0bbf5cf160be8902a141a98df336d957f16",
+        "source": {
+          "path": "set/interaction_entity/muzzle.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 20342,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/muzzle.inc",
+          "crc": 1396813363,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/shell.inc",
+        "sha256": "86ee4cca026f2628c5e97e97805da95c2b83530410fa2157aea779678fd97a4d",
+        "source": {
+          "path": "set/interaction_entity/shell.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 7452,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/shell.inc",
+          "crc": 475179929,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/post.inc",
+        "sha256": "ec4d0c2a242178e59e4c21f3d0d057d9a3605f00ec8cca3bc0c68d7ba2a792c4",
+        "source": {
+          "path": "set/interaction_entity/construction/post.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 4143,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/post.inc",
+          "crc": 792944408,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/fence.inc",
+        "sha256": "54ae5c47754e634ec03f8766b760ec6db38a51551d62b8c28f188b7350b09158",
+        "source": {
+          "path": "set/interaction_entity/construction/fence.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 2891,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/fence.inc",
+          "crc": 3150571899,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/target.inc",
+        "sha256": "a3b4e8ec17230ccdeeffcded5d50cb32bb2faf9ed4e7d342da98f49335592f54",
+        "source": {
+          "path": "set/interaction_entity/construction/target.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 1091,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/target.inc",
+          "crc": 742821782,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/shed.inc",
+        "sha256": "4c57f6d384a5a5a02983f33c41dc5e80eb1bbd5d704a778ee31a698866af881a",
+        "source": {
+          "path": "set/interaction_entity/construction/shed.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 5063,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/shed.inc",
+          "crc": 2941624170,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/dummy.inc",
+        "sha256": "2408a0db841b5e00a0509c70d5781bd2ec7a33e2638e999e3699958476087c1c",
+        "source": {
+          "path": "set/interaction_entity/construction/dummy.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 9479,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/dummy.inc",
+          "crc": 866661786,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/generic.inc",
+        "sha256": "6de38c096b00a20a9004f8ac79ee3b89c9cdaaaf89453bde6ddeaa870ba9f1bf",
+        "source": {
+          "path": "set/interaction_entity/construction/generic.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 3948,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/generic.inc",
+          "crc": 1811731837,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/windows.inc",
+        "sha256": "a048ba9f9b82688dc15dce4fc0987020f5d50f0e43c8e4cd76c5ad107ca3e1c0",
+        "source": {
+          "path": "set/interaction_entity/construction/windows.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 7219,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/windows.inc",
+          "crc": 582695706,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/parts.inc",
+        "sha256": "f042b04ba6660f5e76f9c48e2449ac31872855cc19658d9f5f8a7dad8bb01360",
+        "source": {
+          "path": "set/interaction_entity/construction/parts.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 19042,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/parts.inc",
+          "crc": 4190344613,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/foxhole.inc",
+        "sha256": "90752c36624c81d35e9584d045dc0efe7db111a6efd3da26cefb35062a496fd5",
+        "source": {
+          "path": "set/interaction_entity/construction/foxhole.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 8351,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/foxhole.inc",
+          "crc": 201305013,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/sandbag.inc",
+        "sha256": "29aa5399688f7b96405080006bab278d0e0b7229dd7bf2cf8a2f322e4fc452d9",
+        "source": {
+          "path": "set/interaction_entity/construction/sandbag.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 9952,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/sandbag.inc",
+          "crc": 3604529193,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/staged.inc",
+        "sha256": "31dd6915245fa6cbefeb36380904155533cbb68de275f9146afc8fb01be3674a",
+        "source": {
+          "path": "set/interaction_entity/construction/staged.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 3436,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/staged.inc",
+          "crc": 2826077806,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/special.inc",
+        "sha256": "43b2895785f344913f1938f6957100884315a3f6ca21a66453b40aabf0d76618",
+        "source": {
+          "path": "set/interaction_entity/construction/special.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 10014,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/special.inc",
+          "crc": 1096646276,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/building.inc",
+        "sha256": "aa34402d3f678016230d561cf05a56cd0bd202c00b050b315c2df1b022caebdc",
+        "source": {
+          "path": "set/interaction_entity/construction/building.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 8012,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/building.inc",
+          "crc": 1271085827,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/burning.inc",
+        "sha256": "cbd5f8070aded83141127bf445590e374de73417119f04e9ef6d581c1e5714d8",
+        "source": {
+          "path": "set/interaction_entity/construction/burning.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 4204,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/burning.inc",
+          "crc": 1645418162,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/bridge.inc",
+        "sha256": "35fb3a57dbb27cb80b5017e4d6eef990a1d8241b4241680c57e75f47dcade158",
+        "source": {
+          "path": "set/interaction_entity/construction/bridge.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 42,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/bridge.inc",
+          "crc": 3133791761,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/placement.inc",
+        "sha256": "66658400c3d64d65dd5fcdcc9dd41d5b6f48ce6037cd701658007d1a56ea372f",
+        "source": {
+          "path": "set/interaction_entity/construction/placement.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 5378,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/placement.inc",
+          "crc": 3032388033,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_0ef04b0ad273.inc",
+        "sha256": "be051507a5be6b165ec09d3fcfacd839825cd47e2b3f48b6ab03e887fb4adf08",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_0ef04b0ad273.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1383,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_0ef04b0ad273.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_11d995df9c18.inc",
+        "sha256": "840c3a2c067d458b138d523dfd58a26e842d1eaa346368879395e7d8906eb703",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_11d995df9c18.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 694,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_11d995df9c18.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_19323bd73bea.inc",
+        "sha256": "79469009d393cfa300df77dedbf9c5e7ddf6b00b912a74f7f21bf60cad4981b1",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_19323bd73bea.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1441,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_19323bd73bea.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_27decf8ccc1b.inc",
+        "sha256": "f02a10e264f73d07a7adac1415117fba0a2f757367167d9d22eb8b665edab992",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_27decf8ccc1b.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 5059,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_27decf8ccc1b.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_292cb7fb75bd.inc",
+        "sha256": "464903c4b8bf7d5393443229e466ede8ecd668406e1c5613c3e6b6d7fc81a67a",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_292cb7fb75bd.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 790,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_292cb7fb75bd.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_3276e59f8199.inc",
+        "sha256": "a66d4d06efe7214beb18fad556d38d9a71dd2626f8697a8c1b7294e8593a99b6",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_3276e59f8199.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 802,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_3276e59f8199.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_3609a9ce7ec0.inc",
+        "sha256": "35567b4e1ad47394c61af0e0e24a2b0cd3f34523c3777807ce093f3a7645c871",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_3609a9ce7ec0.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1702,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_3609a9ce7ec0.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_4ab2bb47016f.inc",
+        "sha256": "8fffdab82485123219afc1b836294489c971b97ffb1205b3d83e54d06462f9f4",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_4ab2bb47016f.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 5109,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_4ab2bb47016f.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_696ec999ad5f.inc",
+        "sha256": "3132ed9f049d6224c8bd9521b5b87b05f8795dcf9b56a091a109b41f666f4a4b",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_696ec999ad5f.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 678,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_696ec999ad5f.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_781c6fcf0720.inc",
+        "sha256": "a8ee8939159917be8a113eaa94abc9ba11b17e47c4c9200f8f7b834cfc2d154c",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_781c6fcf0720.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 680,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_781c6fcf0720.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_8416aa9bc364.inc",
+        "sha256": "9216e4c6c5a8b62fb49a0e976abbba5e7cd331571e437ae00c9bfaac07cd2483",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_8416aa9bc364.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 752,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_8416aa9bc364.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_9339f107e4e8.inc",
+        "sha256": "98e7b54417fad26ba49d0a749b218039b5afeb89389f0dc421e8cd7c8e25d539",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_9339f107e4e8.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 790,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_9339f107e4e8.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_b14a2602a1b1.inc",
+        "sha256": "ed2d780a86ac5bda985949680a0291c5d20e9c89f8b73be013c89dd58ec835ef",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_b14a2602a1b1.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 12119,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_b14a2602a1b1.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_bb728f966583.inc",
+        "sha256": "adc74bfb88b7339a879def89e4285f86faca3e18edc60868aa4837e2905338bb",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_bb728f966583.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1383,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_bb728f966583.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_e0dcc79a529a.inc",
+        "sha256": "aaa5cdf1b0b2eac40d41f22b3023c787cc3a6c713ad84712cd8bf6312828c400",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_e0dcc79a529a.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1715,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_e0dcc79a529a.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_e59f40e33576.inc",
+        "sha256": "6184dcc7c21d648a53e8323c6c28c2e4759f9ac7892bc72b27bcd95e997dfa28",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_e59f40e33576.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 700,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_e59f40e33576.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_e5ee481f8031.inc",
+        "sha256": "3abcf00722be1503d0d462ab9980f2a23a166509caf4038a7429fedd07ede7e5",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_e5ee481f8031.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 696,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_e5ee481f8031.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_525623e71a54.inc",
+        "sha256": "2cf22f4ab30276dd6e4408e313969a5ce7e5b9a8d0a1d4494f65d333efa5a1b5",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_525623e71a54.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 3171,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_525623e71a54.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_216206709f0f.inc",
+        "sha256": "7be745514bb51524e2954d62e9d6efaa49b82d595c3d810e798b192e4d049665",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_216206709f0f.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 705,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_216206709f0f.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_09d3124170e4.inc",
+        "sha256": "8976ac4c24ed152015a7f20052c2d4889be2eab412fbf1d30e625eb2738d0768",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_09d3124170e4.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 7584,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_09d3124170e4.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_314a4d507791.inc",
+        "sha256": "7126a2d02a468028850f0e8e0df49e8b3806b9d6060bc64421e95a7bfa61ab74",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_314a4d507791.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 32135,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_314a4d507791.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_4f19228e2cb4.inc",
+        "sha256": "85e6b42fde017bb938d07d4422448ba5f337ad81e07ba3b8b2dbcc575fc633c1",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_4f19228e2cb4.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 27707,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_4f19228e2cb4.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_112fa0081c21.inc",
+        "sha256": "c93b86438dade5f52103e53df1d9868870dd0a4c522cedcc0a0393d70184e5c0",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_112fa0081c21.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 3269,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_112fa0081c21.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      }
+    ],
+    "chassis_events": [
+      "on spawn",
+      "on _explosion",
+      "flame_weapon args flamer1 80 4 45"
+    ],
+    "gun_weapon": "107mm_m1910",
+    "gun_native_fire_clips": [
+      "recoil"
+    ],
+    "gun_sound_channels": [
+      "Cannon_Far",
+      "Cannon_Mid"
+    ],
+    "gun_source_hashes": [
+      {
+        "path": "set/interaction_entity/entity.set",
+        "sha256": "20b0ce2bad5bc08e848333a2121d85b9506c54c1e6d64ec7d3afe3649626f429",
+        "source": {
+          "path": "set/interaction_entity/entity.set",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 1408,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/entity.set",
+          "crc": 2565053536,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/vehicle/animation-defines.inc",
+        "sha256": "beaa6714fac95db912dee5a16b1ac620b54c316cd3007426ba1dfb375fae65b0",
+        "source": {
+          "path": "set/interaction_entity/vehicle/animation-defines.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 887,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/vehicle/animation-defines.inc",
+          "crc": 156560786,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/debug.inc",
+        "sha256": "9bf43cadcb289a95720dc3b43db90087b6824ecbe85af843c478ccc0f6414bd4",
+        "source": {
+          "path": "set/interaction_entity/debug.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 132,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/debug.inc",
+          "crc": 1400820507,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/generic.inc",
+        "sha256": "fa3776da9070022fca04f398a994ebd73ebce6ab3493640ff48c97421f391eaf",
+        "source": {
+          "path": "set/interaction_entity/generic.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 67472,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/generic.inc",
+          "crc": 3821042289,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/dummy.inc",
+        "sha256": "ee4ad6104198a067ae8d36e78451bb203357e8cc459f00627461ccd357d0288c",
+        "source": {
+          "path": "set/interaction_entity/dummy.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 43143,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/dummy.inc",
+          "crc": 849149054,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/explosive.inc",
+        "sha256": "0ec16d4e0e8fe0d213cef4873e282b7656a266bf848f276f223ff233995df71f",
+        "source": {
+          "path": "set/interaction_entity/explosive.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 33126,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/explosive.inc",
+          "crc": 1107988355,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/grenade.inc",
+        "sha256": "fe2fb9f281236f8ca192c3653f8828999497585c70bf85a1646bf5a434571b8d",
+        "source": {
+          "path": "set/interaction_entity/grenade.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 15907,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/grenade.inc",
+          "crc": 4002809928,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/flora.inc",
+        "sha256": "67752a1a60e9b19729214f563de1f4cce4e2d5dcc641915ea0b20dca95713064",
+        "source": {
+          "path": "set/interaction_entity/flora.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 18041,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/flora.inc",
+          "crc": 125501483,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/fauna.inc",
+        "sha256": "1477c08725c6a45090ef75d435ec26d0a61091d2128eb40dfe4c1dacc96b6840",
+        "source": {
+          "path": "set/interaction_entity/fauna.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 8517,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/fauna.inc",
+          "crc": 2354427675,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/human.inc",
+        "sha256": "e000fcef284f228d0fb36830ccde8e0e02c62c65c9c0c74205710a4353716794",
+        "source": {
+          "path": "set/interaction_entity/human.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 37929,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/human.inc",
+          "crc": 3738203511,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/weapons-defines.inc",
+        "sha256": "330d72d0956817988bce79bfd07325119a9f19115f4cb7474105bfb5638086d7",
+        "source": {
+          "path": "set/interaction_entity/weapons-defines.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 25172,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/weapons-defines.inc",
+          "crc": 3498978614,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/icon.inc",
+        "sha256": "344175cbfba1d24e7854bead5ea575d77892b73871d46a3541f5ed4fa35527b1",
+        "source": {
+          "path": "set/interaction_entity/icon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 2299,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/icon.inc",
+          "crc": 2436381417,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/tank/sound-defines.inc",
+        "sha256": "8e47b349194bb1f4400a4b40d59761be12c0f89b79781a1a55131925d38743d3",
+        "source": {
+          "path": "set/interaction_entity/tank/sound-defines.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 63611,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/tank/sound-defines.inc",
+          "crc": 2152697484,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/vehicle/vehicle-main.inc",
+        "sha256": "855f2f980870e952fecb17fd1d668385fcd3f6392cbc3fd13526350239525283",
+        "source": {
+          "path": "set/interaction_entity/vehicle/vehicle-main.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 49004,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/vehicle/vehicle-main.inc",
+          "crc": 4141120850,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/vehicle/car-main.inc",
+        "sha256": "3bd9d1e2ab20c1ddc29791eedf2714a65bfb94758b1221f44fbec50203642a49",
+        "source": {
+          "path": "set/interaction_entity/vehicle/car-main.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 54189,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/vehicle/car-main.inc",
+          "crc": 3012263421,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/vehicle/moto.inc",
+        "sha256": "69d9b1b09c4ccf149cd0dcc390ab0ded338b947b0ba07b2c83dd924181248181",
+        "source": {
+          "path": "set/interaction_entity/vehicle/moto.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 12698,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/vehicle/moto.inc",
+          "crc": 2700937370,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/tank/tank-main.inc",
+        "sha256": "05953aa2a2c95b5d59856cc9105deaa3bc12f4f0c25d8fc78cb6ce53604ad221",
+        "source": {
+          "path": "set/interaction_entity/tank/tank-main.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 67055,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/tank/tank-main.inc",
+          "crc": 3893541143,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/tank/tank-specifics.inc",
+        "sha256": "6bcc7dde4f9f7a0d7c7bd3b173e23a26e683ed234e9e5456893fd3b834b4e535",
+        "source": {
+          "path": "set/interaction_entity/tank/tank-specifics.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 121114,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/tank/tank-specifics.inc",
+          "crc": 1019011758,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/cannon.inc",
+        "sha256": "a6e50c4a56e9450d1114f645216736729d58e596b27ab574556d58889aab6ce4",
+        "source": {
+          "path": "set/interaction_entity/cannon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 99992,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/cannon.inc",
+          "crc": 2123303488,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/airborne.inc",
+        "sha256": "f65c8c290f130f9d0ee425b6c3840fa814ec6555f5060c3149862afa80a43c7b",
+        "source": {
+          "path": "set/interaction_entity/airborne.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 62694,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/airborne.inc",
+          "crc": 1809158977,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/marine.inc",
+        "sha256": "516f130157b503aabc8b1f6bc1929359bbd22b23f7e3cf6319938bef1914b780",
+        "source": {
+          "path": "set/interaction_entity/marine.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 41536,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/marine.inc",
+          "crc": 384785781,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/railway.inc",
+        "sha256": "1ac4f001390fe6508c9fe1f26041d72ca26db1cbb4f2795d4b5bddebb7d25259",
+        "source": {
+          "path": "set/interaction_entity/railway.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 20140,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/railway.inc",
+          "crc": 3055740480,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/dogs.inc",
+        "sha256": "72337c7803ad2cae7d15b43c2c57adc6a1ca0f681474ce65638a430b62bfd799",
+        "source": {
+          "path": "set/interaction_entity/dogs.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 1657,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/dogs.inc",
+          "crc": 3886585382,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/skirmish.inc",
+        "sha256": "ee624ab1d3b75d451611dd412667fabfe51463dc8376cbbe3aa40c7cf0cf8f7a",
+        "source": {
+          "path": "set/interaction_entity/skirmish.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 1940,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/skirmish.inc",
+          "crc": 3401640256,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/stuff.inc",
+        "sha256": "e59f50e986dcbf34ff9bc4cd472aa025f5d25f3ff2c091ca762899a5b624d37b",
+        "source": {
+          "path": "set/interaction_entity/stuff.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 53852,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/stuff.inc",
+          "crc": 1598117714,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/multiplayer.inc",
+        "sha256": "fb3fb633c1918f41a856d16dedf02cc92e9b925c637007c374ea0f0ef436c2ea",
+        "source": {
+          "path": "set/interaction_entity/multiplayer.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 6074,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/multiplayer.inc",
+          "crc": 918884270,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/muzzle.inc",
+        "sha256": "e753afe7d947e385182e313556deb0bbf5cf160be8902a141a98df336d957f16",
+        "source": {
+          "path": "set/interaction_entity/muzzle.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 20342,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/muzzle.inc",
+          "crc": 1396813363,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/shell.inc",
+        "sha256": "86ee4cca026f2628c5e97e97805da95c2b83530410fa2157aea779678fd97a4d",
+        "source": {
+          "path": "set/interaction_entity/shell.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 7452,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/shell.inc",
+          "crc": 475179929,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/post.inc",
+        "sha256": "ec4d0c2a242178e59e4c21f3d0d057d9a3605f00ec8cca3bc0c68d7ba2a792c4",
+        "source": {
+          "path": "set/interaction_entity/construction/post.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 4143,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/post.inc",
+          "crc": 792944408,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/fence.inc",
+        "sha256": "54ae5c47754e634ec03f8766b760ec6db38a51551d62b8c28f188b7350b09158",
+        "source": {
+          "path": "set/interaction_entity/construction/fence.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 2891,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/fence.inc",
+          "crc": 3150571899,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/target.inc",
+        "sha256": "a3b4e8ec17230ccdeeffcded5d50cb32bb2faf9ed4e7d342da98f49335592f54",
+        "source": {
+          "path": "set/interaction_entity/construction/target.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 1091,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/target.inc",
+          "crc": 742821782,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/shed.inc",
+        "sha256": "4c57f6d384a5a5a02983f33c41dc5e80eb1bbd5d704a778ee31a698866af881a",
+        "source": {
+          "path": "set/interaction_entity/construction/shed.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 5063,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/shed.inc",
+          "crc": 2941624170,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/dummy.inc",
+        "sha256": "2408a0db841b5e00a0509c70d5781bd2ec7a33e2638e999e3699958476087c1c",
+        "source": {
+          "path": "set/interaction_entity/construction/dummy.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 9479,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/dummy.inc",
+          "crc": 866661786,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/generic.inc",
+        "sha256": "6de38c096b00a20a9004f8ac79ee3b89c9cdaaaf89453bde6ddeaa870ba9f1bf",
+        "source": {
+          "path": "set/interaction_entity/construction/generic.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 3948,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/generic.inc",
+          "crc": 1811731837,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/windows.inc",
+        "sha256": "a048ba9f9b82688dc15dce4fc0987020f5d50f0e43c8e4cd76c5ad107ca3e1c0",
+        "source": {
+          "path": "set/interaction_entity/construction/windows.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 7219,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/windows.inc",
+          "crc": 582695706,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/parts.inc",
+        "sha256": "f042b04ba6660f5e76f9c48e2449ac31872855cc19658d9f5f8a7dad8bb01360",
+        "source": {
+          "path": "set/interaction_entity/construction/parts.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 19042,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/parts.inc",
+          "crc": 4190344613,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/foxhole.inc",
+        "sha256": "90752c36624c81d35e9584d045dc0efe7db111a6efd3da26cefb35062a496fd5",
+        "source": {
+          "path": "set/interaction_entity/construction/foxhole.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 8351,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/foxhole.inc",
+          "crc": 201305013,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/sandbag.inc",
+        "sha256": "29aa5399688f7b96405080006bab278d0e0b7229dd7bf2cf8a2f322e4fc452d9",
+        "source": {
+          "path": "set/interaction_entity/construction/sandbag.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 9952,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/sandbag.inc",
+          "crc": 3604529193,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/staged.inc",
+        "sha256": "31dd6915245fa6cbefeb36380904155533cbb68de275f9146afc8fb01be3674a",
+        "source": {
+          "path": "set/interaction_entity/construction/staged.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 3436,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/staged.inc",
+          "crc": 2826077806,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/special.inc",
+        "sha256": "43b2895785f344913f1938f6957100884315a3f6ca21a66453b40aabf0d76618",
+        "source": {
+          "path": "set/interaction_entity/construction/special.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 10014,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/special.inc",
+          "crc": 1096646276,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/building.inc",
+        "sha256": "aa34402d3f678016230d561cf05a56cd0bd202c00b050b315c2df1b022caebdc",
+        "source": {
+          "path": "set/interaction_entity/construction/building.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 8012,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/building.inc",
+          "crc": 1271085827,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/burning.inc",
+        "sha256": "cbd5f8070aded83141127bf445590e374de73417119f04e9ef6d581c1e5714d8",
+        "source": {
+          "path": "set/interaction_entity/construction/burning.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 4204,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/burning.inc",
+          "crc": 1645418162,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/bridge.inc",
+        "sha256": "35fb3a57dbb27cb80b5017e4d6eef990a1d8241b4241680c57e75f47dcade158",
+        "source": {
+          "path": "set/interaction_entity/construction/bridge.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 42,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/bridge.inc",
+          "crc": 3133791761,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/construction/placement.inc",
+        "sha256": "66658400c3d64d65dd5fcdcc9dd41d5b6f48ce6037cd701658007d1a56ea372f",
+        "source": {
+          "path": "set/interaction_entity/construction/placement.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 5378,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/interaction_entity/construction/placement.inc",
+          "crc": 3032388033,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_0ef04b0ad273.inc",
+        "sha256": "be051507a5be6b165ec09d3fcfacd839825cd47e2b3f48b6ab03e887fb4adf08",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_0ef04b0ad273.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1383,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_0ef04b0ad273.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_11d995df9c18.inc",
+        "sha256": "840c3a2c067d458b138d523dfd58a26e842d1eaa346368879395e7d8906eb703",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_11d995df9c18.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 694,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_11d995df9c18.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_19323bd73bea.inc",
+        "sha256": "79469009d393cfa300df77dedbf9c5e7ddf6b00b912a74f7f21bf60cad4981b1",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_19323bd73bea.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1441,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_19323bd73bea.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_27decf8ccc1b.inc",
+        "sha256": "f02a10e264f73d07a7adac1415117fba0a2f757367167d9d22eb8b665edab992",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_27decf8ccc1b.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 5059,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_27decf8ccc1b.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_292cb7fb75bd.inc",
+        "sha256": "464903c4b8bf7d5393443229e466ede8ecd668406e1c5613c3e6b6d7fc81a67a",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_292cb7fb75bd.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 790,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_292cb7fb75bd.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_3276e59f8199.inc",
+        "sha256": "a66d4d06efe7214beb18fad556d38d9a71dd2626f8697a8c1b7294e8593a99b6",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_3276e59f8199.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 802,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_3276e59f8199.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_3609a9ce7ec0.inc",
+        "sha256": "35567b4e1ad47394c61af0e0e24a2b0cd3f34523c3777807ce093f3a7645c871",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_3609a9ce7ec0.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1702,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_3609a9ce7ec0.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_4ab2bb47016f.inc",
+        "sha256": "8fffdab82485123219afc1b836294489c971b97ffb1205b3d83e54d06462f9f4",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_4ab2bb47016f.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 5109,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_4ab2bb47016f.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_696ec999ad5f.inc",
+        "sha256": "3132ed9f049d6224c8bd9521b5b87b05f8795dcf9b56a091a109b41f666f4a4b",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_696ec999ad5f.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 678,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_696ec999ad5f.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_781c6fcf0720.inc",
+        "sha256": "a8ee8939159917be8a113eaa94abc9ba11b17e47c4c9200f8f7b834cfc2d154c",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_781c6fcf0720.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 680,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_781c6fcf0720.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_8416aa9bc364.inc",
+        "sha256": "9216e4c6c5a8b62fb49a0e976abbba5e7cd331571e437ae00c9bfaac07cd2483",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_8416aa9bc364.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 752,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_8416aa9bc364.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_9339f107e4e8.inc",
+        "sha256": "98e7b54417fad26ba49d0a749b218039b5afeb89389f0dc421e8cd7c8e25d539",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_9339f107e4e8.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 790,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_9339f107e4e8.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_b14a2602a1b1.inc",
+        "sha256": "ed2d780a86ac5bda985949680a0291c5d20e9c89f8b73be013c89dd58ec835ef",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_b14a2602a1b1.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 12119,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_b14a2602a1b1.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_bb728f966583.inc",
+        "sha256": "adc74bfb88b7339a879def89e4285f86faca3e18edc60868aa4837e2905338bb",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_bb728f966583.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1383,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_bb728f966583.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_e0dcc79a529a.inc",
+        "sha256": "aaa5cdf1b0b2eac40d41f22b3023c787cc3a6c713ad84712cd8bf6312828c400",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_e0dcc79a529a.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 1715,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_e0dcc79a529a.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_e59f40e33576.inc",
+        "sha256": "6184dcc7c21d648a53e8323c6c28c2e4759f9ac7892bc72b27bcd95e997dfa28",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_e59f40e33576.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 700,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_e59f40e33576.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_e5ee481f8031.inc",
+        "sha256": "3abcf00722be1503d0d462ab9980f2a23a166509caf4038a7429fedd07ede7e5",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_e5ee481f8031.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 696,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_e5ee481f8031.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_525623e71a54.inc",
+        "sha256": "2cf22f4ab30276dd6e4408e313969a5ce7e5b9a8d0a1d4494f65d333efa5a1b5",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_525623e71a54.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 3171,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_525623e71a54.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_216206709f0f.inc",
+        "sha256": "7be745514bb51524e2954d62e9d6efaa49b82d595c3d810e798b192e4d049665",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_216206709f0f.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 705,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_216206709f0f.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_09d3124170e4.inc",
+        "sha256": "8976ac4c24ed152015a7f20052c2d4889be2eab412fbf1d30e625eb2738d0768",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_09d3124170e4.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 7584,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_09d3124170e4.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_314a4d507791.inc",
+        "sha256": "7126a2d02a468028850f0e8e0df49e8b3806b9d6060bc64421e95a7bfa61ab74",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_314a4d507791.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 32135,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_314a4d507791.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_4f19228e2cb4.inc",
+        "sha256": "85e6b42fde017bb938d07d4422448ba5f337ad81e07ba3b8b2dbcc575fc633c1",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_4f19228e2cb4.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 27707,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_4f19228e2cb4.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      },
+      {
+        "path": "set/interaction_entity/modular_workshop/mw_112fa0081c21.inc",
+        "sha256": "c93b86438dade5f52103e53df1d9868870dd0a4c522cedcc0a0393d70184e5c0",
+        "source": {
+          "path": "set/interaction_entity/modular_workshop/mw_112fa0081c21.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop",
+          "origin": "Cursed Workshop - Built Vehicles (ACTIVATE THIS)",
+          "source_id": "modular_workshop",
+          "version": "5744002995ea8033",
+          "size": 3269,
+          "priority": 2,
+          "physical_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\mods\\modular_workshop\\resource\\set\\interaction_entity\\modular_workshop\\mw_112fa0081c21.inc",
+          "archive_path": null,
+          "archive_member": null,
+          "crc": null,
+          "modified_ns": 1795742522000000000
+        }
+      }
+    ]
+  },
+  "reserve_squads": [],
+  "camera_authority": {
+    "chassis": "t3485_44_flame",
+    "turret": "107mm_m1910_30",
+    "aiming_transferred": true,
+    "source_hashes": [
+      {
+        "path": "set/third_person/vehicle.inc",
+        "sha256": "c39cb607623dc94e242e4ed3ce7e0abc3731a068e9eed90f87c3150cab94e0e3",
+        "source": {
+          "path": "set/third_person/vehicle.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 28342,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle.inc",
+          "crc": 1631577730,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_ger_tank.inc",
+        "sha256": "0617eda84436be19b02a5567be96134ae5dec8b40a665a709d79375f04ba2b81",
+        "source": {
+          "path": "set/third_person/vehicle_specific_ger_tank.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 72794,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_ger_tank.inc",
+          "crc": 2954388422,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_ger_cannon.inc",
+        "sha256": "1f4b7b63b17e2b6e23e4452e63a0c2f5d5e841602b804d1ef73dc7da018a19ee",
+        "source": {
+          "path": "set/third_person/vehicle_specific_ger_cannon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 25001,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_ger_cannon.inc",
+          "crc": 2766913914,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_rus_tank.inc",
+        "sha256": "1e2daddf39e6d84e116951acb04c55231594d95994b23c12021fb40bf8232933",
+        "source": {
+          "path": "set/third_person/vehicle_specific_rus_tank.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 38298,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_rus_tank.inc",
+          "crc": 2339981105,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_rus_cannon.inc",
+        "sha256": "0c8687bc27280bb9ac1139c40b6e55115396e6983a5f8f48b7e180d728eef018",
+        "source": {
+          "path": "set/third_person/vehicle_specific_rus_cannon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 15848,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_rus_cannon.inc",
+          "crc": 3201175077,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_fin_tank.inc",
+        "sha256": "257e7c253cab2e15c65434ed24a25aa63f762ca748c2e6d317042704c3073c18",
+        "source": {
+          "path": "set/third_person/vehicle_specific_fin_tank.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 2235,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_fin_tank.inc",
+          "crc": 1765766358,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_fin_cannon.inc",
+        "sha256": "743b5d7a03003d9b3c3a55bf0ace81e574826871014884523c1347b96429228b",
+        "source": {
+          "path": "set/third_person/vehicle_specific_fin_cannon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 10958,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_fin_cannon.inc",
+          "crc": 36524760,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_eng_cannon.inc",
+        "sha256": "4a98a00146d40a060cd14fcaa5fac9f47a5e1cac10d74f5cb545e9266c60f59f",
+        "source": {
+          "path": "set/third_person/vehicle_specific_eng_cannon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 8207,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_eng_cannon.inc",
+          "crc": 244649494,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_eng_tank.inc",
+        "sha256": "723c2d108ef76d6d901e3941c70b0acaf936b2c4e79810525fc9cc1fab200fa7",
+        "source": {
+          "path": "set/third_person/vehicle_specific_eng_tank.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 56898,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_eng_tank.inc",
+          "crc": 89377874,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_usa_cannon.inc",
+        "sha256": "31f3f303828a92ecbc825b64ad9bbbd188701f0a0e500a3c49b17ee5c8a362f0",
+        "source": {
+          "path": "set/third_person/vehicle_specific_usa_cannon.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 8092,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_usa_cannon.inc",
+          "crc": 794593095,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_usa_tank.inc",
+        "sha256": "7c8916a159cf75340802b3f918405c3260dfd1e51de2c48344a257972e643bb2",
+        "source": {
+          "path": "set/third_person/vehicle_specific_usa_tank.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 38883,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_usa_tank.inc",
+          "crc": 3235797643,
+          "modified_ns": null
+        }
+      },
+      {
+        "path": "set/third_person/vehicle_specific_marine.inc",
+        "sha256": "44adf39da68741faa67da384a9d94ddcd0daea486648065e32fd31fb21da13ef",
+        "source": {
+          "path": "set/third_person/vehicle_specific_marine.inc",
+          "source_root": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell",
+          "origin": "Gates of Hell",
+          "source_id": "vanilla",
+          "version": "build:26734796",
+          "size": 4366,
+          "priority": 0,
+          "physical_path": null,
+          "archive_path": "C:\\STEAM\\steamapps\\common\\Call to Arms - Gates of Hell\\resource\\gamelogic.pak",
+          "archive_member": "set/third_person/vehicle_specific_marine.inc",
+          "crc": 3592869910,
+          "modified_ns": null
+        }
+      }
+    ]
+  },
+  "warnings": [
+    "Donor-specific non-sound interaction events require game acceptance; they were not copied across unrelated chassis bones.",
+    "GunAssembly: native hull/turret wreck appearance retained; battle aiming, recoil and crew acceptance pending.",
+    "Commander mount: hatch animation and weapon swapping require battle acceptance.",
+    "Verify transplanted optics and aiming in-game.",
+    "El retrato armado todavía no está renderizado; se usó el retrato de respaldo si estaba disponible. Regenerá los retratos."
+  ],
+  "runtime_verified": false,
+  "shop": {
+    "parts": [
+      "t3485_44_flame",
+      "107mm_m1910_30"
+    ],
+    "share": 0.75,
+    "offer": {
+      "cost": 750,
+      "suggested_cost": 900,
+      "stage": 1,
+      "share": 0.75,
+      "parts": [
+        {
+          "template": "t3485_44_flame",
+          "cost": 700.0,
+          "stage": 6
+        },
+        {
+          "template": "107mm_m1910_30",
+          "cost": 500.0,
+          "stage": 3
+        }
+      ],
+      "unpriced": []
+    },
+    "policy": "player_any_campaign",
+    "cost": 750
+  },
+  "portraits": [
+    "portrait_squad",
+    "unit_icon",
+    "unit_icon_small"
+  ],
+  "portrait": {
+    "schema_version": 1,
+    "id": "mw_73a931382412",
+    "source": "chassis_fallback",
+    "template": "t3485_44_flame"
+  }
+}

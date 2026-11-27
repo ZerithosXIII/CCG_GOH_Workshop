@@ -22,34 +22,12 @@
       "version": "b04966977d3ec1c7",
       "require": [],
       "priority": 1,
-      "fingerprint": "e5431bd4d8c341b534d2b66fe1b34b350f5ca5e798eee61c96555b9ee892e957"
-    },
-    {
-      "id": "2564361689",
-      "name": "Target, Infantry, COAX!",
-      "root": "C:\\STEAM\\steamapps\\workshop\\content\\400750\\2564361689",
-      "description": "Fixes tank priorities, tank dont switch automaticaly to HE to get rid of infatnry.",
-      "version": "cc7f1fbfcc2570f0:workshop:3336982017018198412",
-      "require": [],
-      "priority": 2,
-      "fingerprint": "d74ffcce7f46891c612704be3288e5ffce1016255c13bec91050bacfb3ff9b24"
-    },
-    {
-      "id": "3114487841",
-      "name": "Uma poi",
-      "root": "C:\\STEAM\\steamapps\\workshop\\content\\400750\\3114487841",
-      "description": "An anime mod.Replaced USSR tankman with the matikanetannhauser only. Compatible with the (acghs)tankgirl und (acghs)medic. ",
-      "version": "aff539f4eb9e2f06:workshop:6864011626489093424",
-      "require": [],
-      "priority": 3,
-      "fingerprint": "914647a7863394f7d5d490ab6ce42be529dca10e82b55d1e295477fc3a8fed26"
+      "fingerprint": "6d748fd134f8ad765ef32d5e794fb85d3d58cd73e1322cdcaa8cd2e083a93836"
     }
   ],
   "source_order": [
     "vanilla",
-    "conquerklayn",
-    "2564361689",
-    "3114487841"
+    "conquerklayn"
   ],
   "recipient": {
     "id": "m5a1_stuart_late",
@@ -208,7 +186,7 @@
         "archive_path": null,
         "archive_member": null,
         "crc": null,
-        "modified_ns": 1759583352829903000
+        "modified_ns": 1795742518000000000
       }
     },
     {
@@ -226,7 +204,7 @@
         "archive_path": null,
         "archive_member": null,
         "crc": null,
-        "modified_ns": 1791789106351128000
+        "modified_ns": 1795742518000000000
       }
     },
     {
@@ -244,7 +222,7 @@
         "archive_path": null,
         "archive_member": null,
         "crc": null,
-        "modified_ns": 1759583353094630300
+        "modified_ns": 1795742518000000000
       }
     },
     {
@@ -262,7 +240,7 @@
         "archive_path": null,
         "archive_member": null,
         "crc": null,
-        "modified_ns": 1791446629612814000
+        "modified_ns": 1795742518000000000
       }
     },
     {
@@ -298,7 +276,7 @@
         "archive_path": null,
         "archive_member": null,
         "crc": null,
-        "modified_ns": 1792763296111476700
+        "modified_ns": 1795742518000000000
       }
     },
     {
@@ -316,7 +294,7 @@
         "archive_path": null,
         "archive_member": null,
         "crc": null,
-        "modified_ns": 1791786843677984400
+        "modified_ns": 1795742518000000000
       }
     },
     {
@@ -334,7 +312,7 @@
         "archive_path": null,
         "archive_member": null,
         "crc": null,
-        "modified_ns": 1759583353093632000
+        "modified_ns": 1795742518000000000
       }
     },
     {
@@ -352,7 +330,7 @@
         "archive_path": null,
         "archive_member": null,
         "crc": null,
-        "modified_ns": 1792761457763360900
+        "modified_ns": 1795742518000000000
       }
     },
     {

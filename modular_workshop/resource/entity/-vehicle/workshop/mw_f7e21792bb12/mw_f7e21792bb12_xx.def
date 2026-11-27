@@ -1,0 +1,116 @@
+{game_entity
+	(include "/properties/vehicle_xx.ext")
+	
+	
+	{extension "mw_f7e21792bb12_xx.mdl"}
+
+
+
+	
+	{volume "body1"			; Hull and Superstructure
+		{thickness 15
+			{front 35}
+			{top 10}
+			{rear 5}
+			{bottom 10}
+		}
+		{HighHardness}
+	}
+	
+	{volume "engine1"
+		{thickness 15
+			{front 5}
+			{top 10}
+			{bottom 10}
+		}
+		{HighHardness}
+	}
+	{volume "engine2"		; Engine Cover
+		{thickness 15}
+		{HighHardness}
+	}
+	{volume "engine3"		; Internal
+		{thickness 5}
+		{able {NoWoundDecal 0}}
+	}
+	
+	
+	
+	
+	{volume "part1"
+		{thickness 15}
+	}
+	{volume "part2"
+		{thickness 15}
+	}
+	{volume "part3"
+		{thickness 15}
+	}
+	{volume "part5"
+		{thickness 10}
+	}
+	("tracks" thickness(15))
+
+{volume "turret1"		; Turret Ring
+		{thickness 45}
+		{HighHardness}
+	}
+
+{volume "turret2"		; Turret
+		{thickness 45
+			{top 15}
+		}
+		{HighHardness}
+	}
+
+{volume "turret3"		; Turret
+		{thickness 45}
+		{HighHardness}
+	}
+
+{volume "turret4"
+		{thickness 45}
+		{HighHardness}
+	}
+
+{volume "armor1"		; Turret ext
+		{thickness 45}
+		{able {holed}}
+		{HighHardness}
+	}
+
+{volume "armor1"		; Turret ext
+		{thickness 15}
+		{able {holed}}
+		{HighHardness}
+	}
+
+{volume "armor2"		; Turret ext
+		{thickness 15}
+		{HighHardness}
+	}
+
+{volume "armor3"		; Turret ext
+		{thickness 15}
+		{HighHardness}
+	}
+
+{volume "barrel1"
+		{thickness 20
+			{front 45}
+		}
+		{HighHardness}
+	}
+
+{volume "barrel2"
+		{thickness 20}
+	}
+
+{volume "barrel1"
+		{thickness 20}
+	}
+
+{volume "module_part3"
+		{thickness 16}
+	}
+}

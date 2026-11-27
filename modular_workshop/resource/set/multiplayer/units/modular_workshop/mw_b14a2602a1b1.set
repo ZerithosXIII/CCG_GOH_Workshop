@@ -16,7 +16,7 @@
 	{content "* ( mp/rus/mid/tankman:10 mp/rus/mid/tank_commander:1 )"}
 	{button "vehicles"}
 
-	{cost 2570}
+	{cost 1200}
 
 {not_for_player_sale 0}
 

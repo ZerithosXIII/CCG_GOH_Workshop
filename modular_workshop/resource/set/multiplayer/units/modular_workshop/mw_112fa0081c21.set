@@ -16,7 +16,7 @@
 	{content "* ( mp/eng/late/tankman:4 mp/eng/late/tank_commander_m1928:1 )"}
 	{button "vehicles"}
 
-	{cost 500}
+	{cost 520}
 
 {not_for_player_sale 0}
 

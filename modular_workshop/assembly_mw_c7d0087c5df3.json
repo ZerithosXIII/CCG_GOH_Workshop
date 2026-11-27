@@ -1,0 +1,1069 @@
+{
+  "id": "mw_c7d0087c5df3",
+  "output_dir": "C:\\Users\\hourg\\AppData\\Local\\ModularWorkshop\\operations\\20261127_021703_creative_d2f8d2\\compile",
+  "entity_path": "-vehicle/workshop/mw_c7d0087c5df3",
+  "definition_path": "entity/-vehicle/workshop/mw_c7d0087c5df3/mw_c7d0087c5df3.def",
+  "model_path": "entity/-vehicle/workshop/mw_c7d0087c5df3/mw_c7d0087c5df3.mdl",
+  "files": [
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/cw_plate_5fc4a41f04.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/cw_plate_6ce1c699e4.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/cw_plate_db90f23d70.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/cw_plate_df55e75b86.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/cw_plate_steel.dds",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/cw_plate_steel.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_06988e248c.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_1588960660.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_1c1c6c2dea.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_22f3df3711.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_2b7328823f.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_2e54f9b647.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_53a189e1f0.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_6bd2151fdb.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_8a2ea9c7b6.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_8d59b12bbd.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_8ed887b157.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_90e76c6aa7.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_a3440e35b4.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_b6aba812a5.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_c07dd7c58c.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_c3fa4bc011.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_c45bbba12e.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_c996dac225.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hxx_fbfe66b241.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_0618bb8413.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_08403e5bbb.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_10195d85e9.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_1bb33348c9.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_20403ebd25.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_250886a565.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_27db70f7c8.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_2f8e7bd36e.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_37df6ae842.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_3a845277a6.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_47149c4020.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_4f93f00b07.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_581598ddf2.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_5e7dc38e3a.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_5eb10c0b68.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_5f8cbe46a8.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_69b446917c.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_6aa5f9cbec.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_700ede87a0.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_749635b27e.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_74f47e54ef.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_7a3398c8e0.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_7e141926ac.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_84ad7b6694.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_8ccc0759fc.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_8cef485933.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_8e3b9e8594.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_98d17dac92.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_a415f7c030.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_a7e1f94871.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_a9bcaa61d4.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_bc487647af.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_be8b4c6030.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_cfa989e16e.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_d1f62d7194.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_d25727728c.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_d53a752672.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_d73467c957.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_db4ea5dae0.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_e2d762f6f9.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_e8d0ae391a.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_f146343061.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/hx_f46f2d5dcb.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_03bcc3c9cf.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_0627bb5335.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_105da0c948.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_14a6fce339.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_18ec80e942.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_190f8db7d5.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_1ceab0bae2.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_1f79158d71.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_1fa3ff2520.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_218b36c7ab.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_241814387a.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_253504fd85.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_253fc37720.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_29de698e86.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_2e2f81bdc9.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_37419e4ac0.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_3a13968371.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_3a5213c09f.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_438bd497b4.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_474a850078.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_4836ef2356.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_50276de977.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_50b8db178b.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_54099dd8af.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_5839b457e1.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_598ecb8923.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_5ae32d5314.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_621624d989.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_675535d2ce.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_69229a7c8f.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_6eb27ec346.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_70225b418a.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_7296cfa5f7.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_748740a187.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_79357888ec.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_873aaf9f0a.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_87c78bbba6.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_8a33c93827.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_9006b27dbd.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_91fcd524a6.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_934c9a3a2b.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_9d23645fb0.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_9e3d57e595.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_9e4b8845cc.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_9e8d83b8a3.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_a1263226cd.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_a6d13ddb95.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_ab28f307e8.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_ab2f1b5340.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_ab5e63e1b3.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_b299b8cbb9.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_b358f8580e.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_b41a5db7dd.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_bf4e946817.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_c80815ca38.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_cb3eecdab4.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_d1a0c65b66.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_d311497610.vol",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_d3e9846f8d.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_d9e5a94261.anm",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_ddf5031178.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_e38e1f1a67.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_f5fad5498d.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_f79960967e.mtl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_fd8044deb6.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/h_ff3cf1ba7e.ply",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/mw_c7d0087c5df3.def",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/mw_c7d0087c5df3.mdl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/mw_c7d0087c5df3_x.def",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/mw_c7d0087c5df3_x.mdl",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/mw_c7d0087c5df3_xx.def",
+    "resource/entity/-vehicle/workshop/mw_c7d0087c5df3/mw_c7d0087c5df3_xx.mdl"
+  ],
+  "metadata": {
+    "schema_version": 1,
+    "compiler": "independent-gem-assembly",
+    "id": "mw_c7d0087c5df3",
+    "recipient": "t70m",
+    "donor": "t70m",
+    "transform": {
+      "hull": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "turret": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "crew_seats": {},
+      "crew_exclude": [],
+      "assembly_draft": {
+        "schema": 1,
+        "guns": [],
+        "turrets": []
+      },
+      "extra_armor": [
+        {
+          "asset": "custom:plate",
+          "parent": "turret",
+          "position": [
+            10.357883780092195,
+            -10.33268506441926,
+            5.212678761188542
+          ],
+          "rotation": [
+            -0.0642802225581456,
+            -0.23092368273314964,
+            -60.21369862138892
+          ],
+          "plate": {
+            "width": 500,
+            "height": 500,
+            "thickness": 30
+          }
+        },
+        {
+          "asset": "custom:plate",
+          "parent": "turret",
+          "position": [
+            10.357883780092195,
+            10.234413342129699,
+            5.212678761188542
+          ],
+          "rotation": [
+            -0.0642802225581457,
+            -0.23092368273314964,
+            -120.32096098668356
+          ],
+          "plate": {
+            "width": 500,
+            "height": 500,
+            "thickness": 30
+          }
+        },
+        {
+          "asset": "custom:plate",
+          "parent": "gun_rot",
+          "position": [
+            4.2880494094120465,
+            -3.0647576958457137,
+            -2.17035919597749
+          ],
+          "rotation": [
+            -89.99999999999999,
+            -3.1805546814635168e-15,
+            -39.45419213519865
+          ],
+          "plate": {
+            "width": 750,
+            "height": 200,
+            "thickness": 30
+          }
+        },
+        {
+          "asset": "custom:plate",
+          "parent": "gun_rot",
+          "position": [
+            3.6148628410675947,
+            2.849124355208538,
+            -2.17035919597749
+          ],
+          "rotation": [
+            -89.99999999999997,
+            -2.5444437451708134e-14,
+            35.62986331383515
+          ],
+          "plate": {
+            "width": 750,
+            "height": 200,
+            "thickness": 30
+          }
+        },
+        {
+          "asset": "custom:plate",
+          "parent": "gun_rot",
+          "position": [
+            5.531777885203786,
+            -0.026001138514438082,
+            3.295914308421934
+          ],
+          "rotation": [
+            -1.723992453192515e-14,
+            -3.1366160683672975e-16,
+            31.313850143278913
+          ],
+          "plate": {
+            "width": 150,
+            "height": 200,
+            "thickness": 30
+          }
+        },
+        {
+          "asset": "custom:plate",
+          "parent": "gun_rot",
+          "position": [
+            5.491497746924024,
+            0.056553398723544035,
+            -7.117693329842057
+          ],
+          "rotation": [
+            -1.723992453192515e-14,
+            -3.1366160683672975e-16,
+            31.313850143278913
+          ],
+          "plate": {
+            "width": 150,
+            "height": 250,
+            "thickness": 30
+          }
+        }
+      ],
+      "crew_static": true
+    },
+    "crew_roles": [
+      "driver",
+      "gunner"
+    ],
+    "crew_slots": 2,
+    "source_hashes": {
+      "entity/-vehicle/ussr/tank_light/t70m/start.anm": "4cf5c55ab6d181eb28b91845221a1e91662fd4a3ce7012c42d8f36d02a73e01d",
+      "entity/-vehicle/ussr/tank_light/t70m/stop.anm": "517aeb03f1973b0a8f1827ea209551dd55051aaf77365ec2eccc0d9412dcc05d",
+      "entity/-vehicle/ussr/tank_light/t70m/fire.anm": "9422b2fc4c1f89d5f64ff18bafcf4bfbdc1e424f8e1c8eb8bacf92af45caadcb",
+      "entity/-vehicle/ussr/tank_light/t70m/open_driver.anm": "df016653980bad9bce2d3706b474d52229aa99d176f5a5459af3a0d1bdf76bb3",
+      "entity/-vehicle/ussr/tank_light/t70m/open.anm": "7ace0c43e735a55c67513b9884170a21fccc5c6d8fe3e9209accd716cadec9ed",
+      "entity/-vehicle/ussr/tank_light/t70m/body_r.anm": "f95ad41688d5d292c1e1c1394a418b99f7af1a4d670ce235e949666f9e9b7997",
+      "entity/-vehicle/ussr/tank_light/t70m/body.ply": "b74927cc4192a02ab3713dacc2efaec68d186914bd1eba11e37ee9b9e0e30b1e",
+      "entity/-vehicle/ussr/tank_light/t70m/t70m_mat.mtl": "e44313e14b1f1390b520a7019b74a076ee7ccca32255ca8bc66f9ca2e1d767c6",
+      "entity/-vehicle/ussr/tank_light/t70m/turret_r.anm": "d995650b18c1ca8d87ccd3cc38b548b0981d2d1f13b4a48b3c8b7bdead4a17e9",
+      "entity/-vehicle/ussr/tank_light/t70m/turret.ply": "366155fdc9123d2625d46905dbc13c3eba4dc508c42f436c4611f31b882057ce",
+      "entity/-vehicle/ussr/tank_light/t70m/gun_rot.ply": "9aa61a580f87596ba84af6f149353f760101769a082b9741c33e4fa406ccee5d",
+      "entity/-vehicle/ussr/tank_light/t70m/gun.ply": "a23b084d7043b3eb1c11ac4a67728325e233ea2ee8b3c2ce00e094036fb9f06c",
+      "entity/-vehicle/ussr/tank_light/t70m/mgun.ply": "232a760d847ef5c314cc683d67de0aedfc49d8ae65dd4fb28a6c0bacac604ec4",
+      "entity/-vehicle/ussr/tank_light/t70m/dt.mtl": "8170467cf56f366fcdd0b9bf257d6b6feb8844e6b060e68d0232ca145609647d",
+      "entity/-vehicle/ussr/tank_light/t70m/cover1.ply": "d17375d988d80d6bf18017e7297ff90861b494c4cf51eac0f56882cc9066e9ce",
+      "entity/-vehicle/ussr/tank_light/t70m/enumerator1.ply": "6631da868f19eed0762b84be35ad32c90ad269e6416f7c4a4f471ff1da54b95d",
+      "entity/-vehicle/ussr/tank_light/t70m/number1.mtl": "742eaa24eb8b9b1964a4d71e24e731a94a30eec99e500ee468a9286652c54f37",
+      "entity/-vehicle/ussr/tank_light/t70m/number2.mtl": "da56062c53ff46dc6cb16750a716c9dd1a63cae5c5a27fac504c8025b5a93894",
+      "entity/-vehicle/ussr/tank_light/t70m/enumerator2.ply": "08f3fd8a7db2c0a1ba373cfe158c3eef76d71e7df0e5ccbbce74b82cb7f333af",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr07.ply": "d146a664bd0b1365b20ea84798b765d3178a62793d1d9fd50cc8d6085597d259",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell01.ply": "ace4286886e39391fe7a2830b797bfd252ee0e70a03810e5c08bde78a78ffbe2",
+      "entity/-vehicle/ussr/tank_light/t70m/t70m_alpha.mtl": "4cc761ea8a4b05bde39c920231242959ced4af33f6018f01aa8956169df4d46d",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell07.ply": "81d3454038cc84940ce3054a18ae85d8311411c8edb79032b4ea50d9fa4532ea",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr01.ply": "7c6176c84e4451b5d1ae7a2ff94bf6fe23c3180575f22f3a2b54a048e26b7cea",
+      "entity/-vehicle/ussr/tank_light/t70m/cover3.ply": "f58ead6ff7b2177f7de226d7a5e6dcba11f18090eae14b4026d715a90f1f5bbe",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell08.ply": "6a4270ac529c84e80a2e5037b9fd9196021db08df368222f439bc5ad0648ae19",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell09.ply": "7780f9d2d95cfa0577a458903b68e47781ea2e7ee6c17ac0e00a1c445ecb20f4",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell10.ply": "820d249884a0b717592536e1f76b89bbf31b3716815d7459f3920a56f107f45e",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr08.ply": "6c4dd79c7cddebc4f1c2e42848395ea752d1159ef9d8bab1ae94eda22170d649",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr09.ply": "92746224d08225430f5cc28193273bde071adce7cdd135e5a88a4919dd305a33",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr10.ply": "816c0c789a6a029dc30dc61efbd0fe6423d909e24e68ec46c225f4976e15151d",
+      "entity/-vehicle/ussr/tank_light/t70m/detail4.ply": "81ed62bf023d6447909c5976eadbb3ed390faca70d6baf71017eaa6732063496",
+      "entity/-vehicle/ussr/tank_light/t70m/detail1.ply": "710b7d89885bfb5a5a5516ede5b2f932fe3517dde2e1b996d33f6df5511bf67c",
+      "entity/-vehicle/ussr/tank_light/t70m/detail3.ply": "3ba2eaee4db781a8dedceb480c00f4f05707e9d9bce5ad91c0e209d071c1d9e9",
+      "entity/-vehicle/ussr/tank_light/t70m/detail2.ply": "58509bf6350b2861412d2e9433693f123170f3dd171bc6a7caa84000b4e99aea",
+      "entity/-vehicle/ussr/tank_light/t70m/engine.ply": "06f8578c89aa4b2321ef06bf640f58f791c3d2441369bbf943ccfc56ebecad34",
+      "entity/-vehicle/ussr/tank_light/t70m/enginecover.ply": "8dbdcf38d21fb2e9aa78d28ad9cce10e752a28edf4078cc144cb87f8e117496c",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell02.ply": "dc57d830c638b61816e22bd17203fd189b9177de8e90c408db97a6cb8f5a1834",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell03.ply": "f7cc94cc3d37a1c4e282d5d0ac17d1d6d97f4aeeccc8b72668a4622e733e604e",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell04.ply": "48f6a4105a761802c916d065f3a7e1efbdd2ea81fbd355956c3b7c74781e75e4",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell05.ply": "37c1d5312fb4514fca9b5ef31047018c7c48d717333d5bde92d7ab8cd45afb2a",
+      "entity/-vehicle/ussr/tank_light/t70m/wheell06.ply": "c959520174c4f21a29edcf08f2d8878cd3d7e13ffd659ae22058b6ae0b3ce50a",
+      "entity/-vehicle/ussr/tank_light/t70m/torzl.ply": "4970abfef0a8232791b772d6e5f057058334bf6bf22346fde1c44e8c648d1b35",
+      "entity/-vehicle/ussr/tank_light/t70m/trackl.ply": "dc91cb69af237ab53e12bbad6bf320245499f6ac2fb1092f32956c6eb5a481bf",
+      "entity/-vehicle/ussr/tank_light/t70m/track.mtl": "979f55a2adf75a64457bd80fa64474b04020401d8f8cbdc79f404a7baedd9402",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr02.ply": "046ca71373f65be1b4b68aef09e6685e0c082f539aaf45f8a2939b020f5a0b8a",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr03.ply": "ede24933cc81e8e7bbf74130ddd911a4ab90e5a10ddee8c3690753e3c2b8177e",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr04.ply": "4f0e9b04a0a971d617445d16676b40944602740698690a65c1729d5e6de022d2",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr05.ply": "af14a8907365d8f05f6b0ae488befb3f8484ef277c7f932cb5548a1aa3ef17c0",
+      "entity/-vehicle/ussr/tank_light/t70m/wheelr06.ply": "da363de66f1d36fa36be282f34675cd76f1333204088c8ce30bfcd69c76a92e3",
+      "entity/-vehicle/ussr/tank_light/t70m/torzr.ply": "b33b2c1114aadd545ca7694dfdc57b9df23098eaa17e2bc3d3be07cf188b9553",
+      "entity/-vehicle/ussr/tank_light/t70m/trackr.ply": "c14b5a339a99a78998fa7a78ada743998f4dbcd642e407be783ecd0f47e54841",
+      "entity/-vehicle/ussr/tank_light/t70m/barrel.vol": "0b8d57ad0269c56f0071f9c68279e9ff94eb0b11f0509634d02b88659fb50228",
+      "entity/-vehicle/ussr/tank_light/t70m/body1.vol": "43bff78ed5061ecc0a26065f870568f944043dcd5823128984504aa1e3060bad",
+      "entity/-vehicle/ussr/tank_light/t70m/engine1.vol": "d5ba9bdc426536ee483ed414eb19542b76e116fa34badeb165a114da507cbeb0",
+      "entity/-vehicle/ussr/tank_light/t70m/engine2.vol": "638e78177406e1b73f09674302aae8b4a251dfa723827f2f1f9efc1e00abd769",
+      "entity/-vehicle/ussr/tank_light/t70m/fuel.vol": "2e843b5f65cfbdb02a0631a75530eeaa6d6ae9db8f93313100f5edca58332870",
+      "entity/-vehicle/ussr/tank_light/t70m/hole1.vol": "f65120172d9a7ed74120308ee87762b32960c1123fc87066de00dd62ad1f56dc",
+      "entity/-vehicle/ussr/tank_light/t70m/hole2.vol": "04476c1c154a3ad34d29c6f3b60b135c5808613bd5c74074d25bd502ab916700",
+      "entity/-vehicle/ussr/tank_light/t70m/mantlet.vol": "87dcdddc56cf216d630e991cc0caba549c29f1fe37b4d99857b1d0a72186560e",
+      "entity/-vehicle/ussr/tank_light/t70m/ram.vol": "62a4282b989c9ea8339709d02381d5c3abe9636fa8b1305e48a5f7b3e4dbcffc",
+      "entity/-vehicle/ussr/tank_light/t70m/trackleft.vol": "81211c06ece6de8b8214e4f4dc5f6ac0b8c94cb32b8201b30d0d0ab43246b058",
+      "entity/-vehicle/ussr/tank_light/t70m/trackright.vol": "1ffab76b36badf1d7a88a17e12951564cc156b79fc955be9f8311d8197351440",
+      "entity/-vehicle/ussr/tank_light/t70m/turret1.vol": "20f0887275e775ae7526ac30a078e8bbf03f24e46ba017fb40b4ed0700881959",
+      "entity/-vehicle/ussr/tank_light/t70m/turret2.vol": "3c3a30a040a7c1e467fc0ccf4c92d3836642d5172f45394e13a7eff4d9e494a2",
+      "entity/-vehicle/ussr/tank_light/t70m/turret3.vol": "c14a06584286abed06d04c64aabc79ededeeee406ad17d37dd8d053f61aa2606",
+      "entity/-vehicle/ussr/tank_light/t70m/t70m.mdl": "5e3ab2e49b0e744fdf96901e15c298eea58166c6bd2a51622034d2baa7d6e647",
+      "entity/-vehicle/ussr/tank_light/t70m/t70m.def": "6eb258de10340d1d51fe9d2d289169cd2d1902eca002aaf31f058f4a3dd45995",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/body_b.anm": "129c5688e48b5c008adaf2881b1a85d959afe0050262ecf92e0a2bffd393c710",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/body.ply": "b74927cc4192a02ab3713dacc2efaec68d186914bd1eba11e37ee9b9e0e30b1e",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/t70m_mat.mtl": "80fc5788ed316931b04c0ce38163a4c3473ca0bc9363158c53e034492c41858e",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/turret_b.anm": "ed1e14c09f1cab917803898dc55bae73f14022d1ba7b03ddd3297ed45e57c167",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/turret.ply": "366155fdc9123d2625d46905dbc13c3eba4dc508c42f436c4611f31b882057ce",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/gun_rot.ply": "9aa61a580f87596ba84af6f149353f760101769a082b9741c33e4fa406ccee5d",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/gun.ply": "ee6360fdebaa9a1eb490e6a5208868399daa28d038ee25108b8080cda4476d62",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/cover1.ply": "d17375d988d80d6bf18017e7297ff90861b494c4cf51eac0f56882cc9066e9ce",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr07.ply": "d146a664bd0b1365b20ea84798b765d3178a62793d1d9fd50cc8d6085597d259",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell01.ply": "66a5e951b5ee1ce348092a2eb5bc86172bca376de12aaa3c09afeee217c4d0c6",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/t70m_alpha.mtl": "6f02d7d84bc7d673c954aead9a1d544a93d8c62d5dd84ec6e6525a255b1f9514",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell07.ply": "81d3454038cc84940ce3054a18ae85d8311411c8edb79032b4ea50d9fa4532ea",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr01.ply": "5ebdf87c0b1f3b2a7fb6b81314b6268ea814a4d44ae17f199eae361f7928dfe3",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/cover3.ply": "f58ead6ff7b2177f7de226d7a5e6dcba11f18090eae14b4026d715a90f1f5bbe",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell08.ply": "6a4270ac529c84e80a2e5037b9fd9196021db08df368222f439bc5ad0648ae19",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell09.ply": "7780f9d2d95cfa0577a458903b68e47781ea2e7ee6c17ac0e00a1c445ecb20f4",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell10.ply": "820d249884a0b717592536e1f76b89bbf31b3716815d7459f3920a56f107f45e",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr08.ply": "6c4dd79c7cddebc4f1c2e42848395ea752d1159ef9d8bab1ae94eda22170d649",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr09.ply": "92746224d08225430f5cc28193273bde071adce7cdd135e5a88a4919dd305a33",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr10.ply": "816c0c789a6a029dc30dc61efbd0fe6423d909e24e68ec46c225f4976e15151d",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/detail4.ply": "81ed62bf023d6447909c5976eadbb3ed390faca70d6baf71017eaa6732063496",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/detail1.ply": "710b7d89885bfb5a5a5516ede5b2f932fe3517dde2e1b996d33f6df5511bf67c",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/detail3.ply": "3ba2eaee4db781a8dedceb480c00f4f05707e9d9bce5ad91c0e209d071c1d9e9",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/detail2.ply": "58509bf6350b2861412d2e9433693f123170f3dd171bc6a7caa84000b4e99aea",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/engine.ply": "c9b92417b59d7c1dff96e2b6e8deeaf70a4f9c1f38b6b094910c09ff50812dca",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/enginecover.ply": "8dbdcf38d21fb2e9aa78d28ad9cce10e752a28edf4078cc144cb87f8e117496c",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/trackl_b.anm": "2b07b2e5af98fc8ca81823189f59e75d911f6fc8200a2cc2e511eb53d07a2c23",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell02.ply": "dc57d830c638b61816e22bd17203fd189b9177de8e90c408db97a6cb8f5a1834",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell03.ply": "f7cc94cc3d37a1c4e282d5d0ac17d1d6d97f4aeeccc8b72668a4622e733e604e",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell04.ply": "48f6a4105a761802c916d065f3a7e1efbdd2ea81fbd355956c3b7c74781e75e4",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell05.ply": "37c1d5312fb4514fca9b5ef31047018c7c48d717333d5bde92d7ab8cd45afb2a",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheell06.ply": "c959520174c4f21a29edcf08f2d8878cd3d7e13ffd659ae22058b6ae0b3ce50a",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/torzl.ply": "4970abfef0a8232791b772d6e5f057058334bf6bf22346fde1c44e8c648d1b35",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/trackl.ply": "e0ccbaadeb1a557e204675c3384c071a1b24b5a4a2f3d6af25d744515e572ea5",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/track.mtl": "979f55a2adf75a64457bd80fa64474b04020401d8f8cbdc79f404a7baedd9402",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/trackr_b.anm": "81147942338d20a66a8cf79d420e2c2f3b9ee023bb0edc5aefbf0fd2c54a6c01",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr02.ply": "046ca71373f65be1b4b68aef09e6685e0c082f539aaf45f8a2939b020f5a0b8a",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr03.ply": "ede24933cc81e8e7bbf74130ddd911a4ab90e5a10ddee8c3690753e3c2b8177e",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr04.ply": "4f0e9b04a0a971d617445d16676b40944602740698690a65c1729d5e6de022d2",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr05.ply": "af14a8907365d8f05f6b0ae488befb3f8484ef277c7f932cb5548a1aa3ef17c0",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/wheelr06.ply": "da363de66f1d36fa36be282f34675cd76f1333204088c8ce30bfcd69c76a92e3",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/torzr.ply": "b33b2c1114aadd545ca7694dfdc57b9df23098eaa17e2bc3d3be07cf188b9553",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/trackr.ply": "a44fe01b96b2a8315f6e33ac852128858191116df0c4525434c63e901e5f1580",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/t70m_x.mdl": "211a13554635e388cba8af462b747a4292a37d9917b9d76a9d9a4c2039371637",
+      "entity/-vehicle/ussr/tank_light/x/t70m_x/t70m_x.def": "814389aacb33dd89bc2967ce5db86408660dce1b1390b8d46c615dc22f55544b",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/body.ply": "d375ad76a6740941f0c28c1b60f0aca3c3952545ba9f3994cfe9af36c948a719",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/t70m_alpha.mtl": "39f7d7cca155665ff09d355302ea5d8fb198b1b58c4b58c798fd80340e550458",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/t70m_mat.mtl": "ac00bf4d0497d55200e19cc64f8f8ef6d8e82f1802789be70d0f35a5c8f1ff1b",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/turret.ply": "83250f7e7b3de8d82d745a27841882092c5475d5ea4ff0916af558ed3cc12d10",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/part1.ply": "4e87e1ad2a8aa00267b7167a82df3667aef87ca819392dd2b9184af3bd17bf92",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/part5.ply": "76334390326847ad952712150ecf375875e65aacba0a60dd889e7d8c37ec0b58",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/part3.ply": "ce88b491082187449f20e1157689b756a6b47e4766a962e54d00e4296e7b7c63",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/part2.ply": "4a9787ca3285ca62b7f0e52167f201d97d26848d0acbf5859e609f1168b47d24",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/barrel.vol": "35abb7603700203e8617d277e5bf49d32eb137fd708e064f42ccc96eec7dd633",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/body1.vol": "78cc55f2c7d0e2da4261b22e4014d12ef4a5f1a9ad3d4a4672c3ca3a145c1805",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/engine1.vol": "ece6527dd8ea7883e735bbd3aa96d195b66c9c6309854da5ea6962461f38a3a3",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/engine2.vol": "5db22bd52f67bdca8ee5ee041c321fe2b44b612751840806475388ccfbf827e4",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/mantlet.vol": "d35f1a3f3daaf48d0a33b1b892aa4a797a261759de20f9c59c383c32cb890050",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/part5.vol": "c363b7bf9c8d10cfb5060e4d807ea31498c3eeb1d04a3487a834fbcb39711268",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/trackleft.vol": "3d9fd5d964c82baa73b2123faef1878b93dd9eb8915cdb5938c8f1992b2109e5",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/trackright.vol": "f6a87c78ddc9bda8cbe083a561112dae6f980d7de7148f69a926c318c1c7862b",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/turret1.vol": "fd21f6edbfe3ede0e1bc4ec07a237260dd496e4332e0a6dbf388978d55612e03",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/turret2.vol": "7b184664509af12334cd646ca6577fb4aaf47cee26067c579f1b52878e31fd9d",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/turret3.vol": "fde71de779eaf3d88ab61be4e6e47aae280934588a0f3d93efe82522fe38988a",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/t70m_xx.mdl": "8834fba218d378fcd33725fd99cc7a52ba1c871c6137e971bd70d8ba96fcdd4f",
+      "entity/-vehicle/ussr/tank_light/x/t70m_xx/t70m_xx.def": "037980a1e4035289b659e988602fa56b138c4bc032d955a690cb9a1b1af0ca9d"
+    },
+    "crew_visibility": [
+      {
+        "place": "driver",
+        "bone": "",
+        "native_internal": true,
+        "can_hide": false,
+        "hidden": false,
+        "part": "hull",
+        "source_place": "driver"
+      },
+      {
+        "place": "gunner",
+        "bone": "",
+        "native_internal": true,
+        "can_hide": false,
+        "hidden": false,
+        "part": "hull",
+        "source_place": "gunner"
+      }
+    ],
+    "crew_attachment": [],
+    "manual_crew": [],
+    "recipient_mount": "@full",
+    "donor_mount": "@full",
+    "bone_mapping": {},
+    "bone_map": {},
+    "state_profile": {
+      "weaponry_policy": "reset",
+      "inventory_policy": "recipient",
+      "allowed_damage_ids": [
+        "ammo",
+        "armor",
+        "armor1",
+        "armor10",
+        "armor11",
+        "armor12",
+        "armor13",
+        "armor14",
+        "armor15",
+        "armor2",
+        "armor3",
+        "armor4",
+        "armor5",
+        "armor6",
+        "armor7",
+        "armor8",
+        "armor9",
+        "armorL1",
+        "armorL2",
+        "armorL3",
+        "armorL4",
+        "armorL5",
+        "armorL6",
+        "armorL7",
+        "armorL8",
+        "armorL9",
+        "armorR1",
+        "armorR2",
+        "armorR3",
+        "armorR4",
+        "armorR5",
+        "armorR6",
+        "armorR7",
+        "armorR8",
+        "armorR9",
+        "armor_driver",
+        "armor_engine",
+        "armor_front1",
+        "armor_front2",
+        "armor_front3",
+        "armor_front4",
+        "armor_hull",
+        "armor_mantlet",
+        "armor_mg_port",
+        "armor_plate",
+        "armor_visor1",
+        "armor_visor2",
+        "armor_visor3",
+        "barrel",
+        "body",
+        "body1",
+        "breach",
+        "breech",
+        "detail4",
+        "engine",
+        "engine1",
+        "engine2",
+        "engine3",
+        "fuel",
+        "gun",
+        "hole",
+        "hole1",
+        "hole10",
+        "hole11",
+        "hole12",
+        "hole13",
+        "hole14",
+        "hole15",
+        "hole16",
+        "hole17",
+        "hole18",
+        "hole19",
+        "hole2",
+        "hole20",
+        "hole21",
+        "hole22",
+        "hole23",
+        "hole24",
+        "hole25",
+        "hole3",
+        "hole4",
+        "hole5",
+        "hole6",
+        "hole7",
+        "hole8",
+        "hole9",
+        "mantlet",
+        "mw_armor_0_v0",
+        "mw_armor_1_v0",
+        "mw_armor_2_v0",
+        "mw_armor_3_v0",
+        "mw_armor_4_v0",
+        "mw_armor_5_v0",
+        "ram",
+        "sandbag",
+        "sandbag1",
+        "sandbag2",
+        "sandbag3",
+        "sandbag4",
+        "sandbag5",
+        "select",
+        "shieldw",
+        "shieldw1",
+        "shieldw2",
+        "shieldw3",
+        "shieldw4",
+        "shieldw5",
+        "shieldw6",
+        "trackleft",
+        "trackleft1",
+        "trackleft10",
+        "trackleft11",
+        "trackleft12",
+        "trackleft13",
+        "trackleft14",
+        "trackleft15",
+        "trackleft16",
+        "trackleft17",
+        "trackleft18",
+        "trackleft2",
+        "trackleft3",
+        "trackleft4",
+        "trackleft5",
+        "trackleft6",
+        "trackleft7",
+        "trackleft8",
+        "trackleft9",
+        "trackright",
+        "trackright1",
+        "trackright10",
+        "trackright11",
+        "trackright12",
+        "trackright13",
+        "trackright14",
+        "trackright15",
+        "trackright16",
+        "trackright17",
+        "trackright18",
+        "trackright2",
+        "trackright3",
+        "trackright4",
+        "trackright5",
+        "trackright6",
+        "trackright7",
+        "trackright8",
+        "trackright9",
+        "transmission",
+        "turret",
+        "turret1",
+        "turret2",
+        "turret3"
+      ],
+      "weapon_places": [
+        "gun",
+        "mgun2"
+      ],
+      "hull_authority": "t70m",
+      "turret_authority": "t70m"
+    },
+    "wrecks": [
+      {
+        "state": "x",
+        "module_lost": false,
+        "native_chassis_preserved": true
+      },
+      {
+        "state": "xx",
+        "module_lost": false,
+        "native_chassis_preserved": true
+      }
+    ],
+    "validation": {
+      "structural": "passed",
+      "dependencies": {
+        "models": 3,
+        "local_references": 126,
+        "files": 140,
+        "passed": true
+      },
+      "game_runtime": "pending",
+      "campaign_acceptance": "pending"
+    },
+    "weapon_effects": [
+      {
+        "place": "gun",
+        "shooters": [
+          "foresight1"
+        ],
+        "optional_views": [
+          "flashbarrel1",
+          "flashbarrel1smoke",
+          "minimum_ground_fx",
+          "minimum_sand_fx",
+          "minimum_snow_fx"
+        ],
+        "projected_barrels": false,
+        "setup": [
+          "{add_view \"tank_canon_fire_37_47\"\t\t\t\"flashbarrelminimum\"\t\"foresight1\"}",
+          "{link_sound\t\t\"action_recoil_Cannon\"\t\t\"weapon/shot/cannon/s1/recoil/Shared/Cannon/\"}",
+          "{link_sound\t\t\"Cannon_Mid\"\t\t\t\t\"weapon/shot/cannon/s2/d2/Shared/Cannon_45to47mm/\"}",
+          "{link_sound\t\t\"Cannon_Far\"\t\t\t\t\"weapon/shot/cannon/s2/d3/Shared/Cannon_45to47mm/\"}"
+        ],
+        "events": [
+          "{on fire \"gun\" overload\r\n\t\t{view start \"flashbarrel1\"}\r\n\t\t{view start \"flashbarrel1smoke\"}\r\n\t\t{ani_play \"fire\"}\r\n\t\n{play_sound \"action_recoil_Cannon\"}\n\n{play_sound \"Cannon_Mid\"}\n\n{play_sound \"Cannon_Far\"}\n\n{view start \"flashbarrelminimum\"}\n\n{call \"minimum_terrain_fx\"}\n}",
+          "{on \"minimum_terrain_fx\"\r\n\t\t{if not rain\r\n\t\t\t{if terrain_fx \"ground\"\r\n\t\t\t\t{view start \"minimum_ground_fx\"}\r\n\t\t\telse terrain_fx \"mud\"\r\n\t\t\t\t;//none\r\n\t\t\telse terrain_fx \"water\"\r\n\t\t\t\t;//none\r\n\t\t\telse terrain_fx \"shallow_water\"\r\n\t\t\t\t;//none\r\n\t\t\telse terrain_fx \"sand\"\r\n\t\t\t\t{view start \"minimum_sand_fx\"}\r\n\t\t\telse terrain_fx \"snow\"\r\n\t\t\t\t{view start \"minimum_snow_fx\"}\r\n\t\t\telse terrain_fx \"ice\"\r\n\t\t\t\t{view start \"minimum_snow_fx\"}\r\n\t\t\telse\r\n\t\t\t\t{view start \"minimum_ground_fx\"}\r\n\t\t\t}\r\n\t\telse\r\n\t\t\t;//do nothing\r\n\t\t}\r\n\t}"
+        ],
+        "origin": "t70m"
+      },
+      {
+        "place": "mgun2",
+        "shooters": [
+          "foresight5"
+        ],
+        "optional_views": [],
+        "projected_barrels": false,
+        "setup": [
+          "{add_view\t\"flash_gun_big\"\t\"flashbarrel5\"\t\"foresight5\"}"
+        ],
+        "events": [
+          "{on fire \"mgun2\" overload\r\n\t\t\t{if effector \"stuff weapon\"\r\n\t\t\t\t{with_effector\r\n\t\t\t\t\t{call \"fire\"}\r\n\t\t\t\t}\r\n\t\t\telse\r\n\t\t\t\t\r\n\t; Granular Head – played on EVERY shot\r\n\t{play_sound \"action_recoil\"}\r\n\t{play_sound \"head_mid\"}\r\n\t{play_sound \"head_far\"}\r\n\t{tags add \"firing\"}\r\n\t{kill_delay \"burst_end\"}\r\n\r\n\t{delay 0.02 \"burst_end\"\r\n\t\t{tags remove \"firing\"}\r\n\t\t; Tail – plays only when the burst is complete\r\n\t\t{play_sound \"tail_close\"}\r\n\t\t{play_sound \"tail_mid\"}\r\n\t\t{play_sound \"tail_far\"}\r\n\t}\r\n\r\n\t\t\t\t{view start \"flashbarrel5\"}\r\n\t\t\t\t{delay 0.2\r\n\t\t\t\t\t{view pause \"flashbarrel5\"}\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t}"
+        ],
+        "origin": "t70m"
+      }
+    ],
+    "interaction_donor": "t70m",
+    "extra_armor": [
+      {
+        "asset": "custom:plate",
+        "parent": "turret",
+        "plate": {
+          "width": 500.0,
+          "height": 500.0,
+          "thickness": 30.0
+        },
+        "position": [
+          10.357883780092195,
+          -10.33268506441926,
+          5.212678761188542
+        ],
+        "rotation": [
+          -0.0642802225581456,
+          -0.23092368273314964,
+          -60.21369862138892
+        ],
+        "bones": [
+          "mw_armor_0_root"
+        ],
+        "volumes": {
+          "plate": "mw_armor_0_v0"
+        },
+        "materials": [
+          "steel"
+        ],
+        "thickness": [
+          30.0
+        ],
+        "cast_steel": false,
+        "passive": true,
+        "custom": true,
+        "contract_sha256": "eb84cc86b2c5a32bc4de6c7980a24ae57d3b55957e29b2c92113bbe82bd94f9e"
+      },
+      {
+        "asset": "custom:plate",
+        "parent": "turret",
+        "plate": {
+          "width": 500.0,
+          "height": 500.0,
+          "thickness": 30.0
+        },
+        "position": [
+          10.357883780092195,
+          10.234413342129699,
+          5.212678761188542
+        ],
+        "rotation": [
+          -0.0642802225581457,
+          -0.23092368273314964,
+          -120.32096098668356
+        ],
+        "bones": [
+          "mw_armor_1_root"
+        ],
+        "volumes": {
+          "plate": "mw_armor_1_v0"
+        },
+        "materials": [
+          "steel"
+        ],
+        "thickness": [
+          30.0
+        ],
+        "cast_steel": false,
+        "passive": true,
+        "custom": true,
+        "contract_sha256": "eb84cc86b2c5a32bc4de6c7980a24ae57d3b55957e29b2c92113bbe82bd94f9e"
+      },
+      {
+        "asset": "custom:plate",
+        "parent": "gun_rot",
+        "plate": {
+          "width": 750.0,
+          "height": 200.0,
+          "thickness": 30.0
+        },
+        "position": [
+          4.2880494094120465,
+          -3.0647576958457137,
+          -2.17035919597749
+        ],
+        "rotation": [
+          -89.99999999999999,
+          -3.1805546814635168e-15,
+          -39.45419213519865
+        ],
+        "bones": [
+          "mw_armor_2_root"
+        ],
+        "volumes": {
+          "plate": "mw_armor_2_v0"
+        },
+        "materials": [
+          "steel"
+        ],
+        "thickness": [
+          30.0
+        ],
+        "cast_steel": false,
+        "passive": true,
+        "custom": true,
+        "contract_sha256": "eb84cc86b2c5a32bc4de6c7980a24ae57d3b55957e29b2c92113bbe82bd94f9e"
+      },
+      {
+        "asset": "custom:plate",
+        "parent": "gun_rot",
+        "plate": {
+          "width": 750.0,
+          "height": 200.0,
+          "thickness": 30.0
+        },
+        "position": [
+          3.6148628410675947,
+          2.849124355208538,
+          -2.17035919597749
+        ],
+        "rotation": [
+          -89.99999999999997,
+          -2.5444437451708134e-14,
+          35.62986331383515
+        ],
+        "bones": [
+          "mw_armor_3_root"
+        ],
+        "volumes": {
+          "plate": "mw_armor_3_v0"
+        },
+        "materials": [
+          "steel"
+        ],
+        "thickness": [
+          30.0
+        ],
+        "cast_steel": false,
+        "passive": true,
+        "custom": true,
+        "contract_sha256": "eb84cc86b2c5a32bc4de6c7980a24ae57d3b55957e29b2c92113bbe82bd94f9e"
+      },
+      {
+        "asset": "custom:plate",
+        "parent": "gun_rot",
+        "plate": {
+          "width": 150.0,
+          "height": 200.0,
+          "thickness": 30.0
+        },
+        "position": [
+          5.531777885203786,
+          -0.026001138514438082,
+          3.295914308421934
+        ],
+        "rotation": [
+          -1.723992453192515e-14,
+          -3.1366160683672975e-16,
+          31.313850143278913
+        ],
+        "bones": [
+          "mw_armor_4_root"
+        ],
+        "volumes": {
+          "plate": "mw_armor_4_v0"
+        },
+        "materials": [
+          "steel"
+        ],
+        "thickness": [
+          30.0
+        ],
+        "cast_steel": false,
+        "passive": true,
+        "custom": true,
+        "contract_sha256": "eb84cc86b2c5a32bc4de6c7980a24ae57d3b55957e29b2c92113bbe82bd94f9e"
+      },
+      {
+        "asset": "custom:plate",
+        "parent": "gun_rot",
+        "plate": {
+          "width": 150.0,
+          "height": 250.0,
+          "thickness": 30.0
+        },
+        "position": [
+          5.491497746924024,
+          0.056553398723544035,
+          -7.117693329842057
+        ],
+        "rotation": [
+          -1.723992453192515e-14,
+          -3.1366160683672975e-16,
+          31.313850143278913
+        ],
+        "bones": [
+          "mw_armor_5_root"
+        ],
+        "volumes": {
+          "plate": "mw_armor_5_v0"
+        },
+        "materials": [
+          "steel"
+        ],
+        "thickness": [
+          30.0
+        ],
+        "cast_steel": false,
+        "passive": true,
+        "custom": true,
+        "contract_sha256": "eb84cc86b2c5a32bc4de6c7980a24ae57d3b55957e29b2c92113bbe82bd94f9e"
+      }
+    ],
+    "file_hashes": {
+      "h_03bcc3c9cf.anm": "4cf5c55ab6d181eb28b91845221a1e91662fd4a3ce7012c42d8f36d02a73e01d",
+      "h_6eb27ec346.anm": "517aeb03f1973b0a8f1827ea209551dd55051aaf77365ec2eccc0d9412dcc05d",
+      "h_474a850078.anm": "9422b2fc4c1f89d5f64ff18bafcf4bfbdc1e424f8e1c8eb8bacf92af45caadcb",
+      "h_d3e9846f8d.anm": "df016653980bad9bce2d3706b474d52229aa99d176f5a5459af3a0d1bdf76bb3",
+      "h_d9e5a94261.anm": "7ace0c43e735a55c67513b9884170a21fccc5c6d8fe3e9209accd716cadec9ed",
+      "h_873aaf9f0a.anm": "f95ad41688d5d292c1e1c1394a418b99f7af1a4d670ce235e949666f9e9b7997",
+      "h_f79960967e.mtl": "e44313e14b1f1390b520a7019b74a076ee7ccca32255ca8bc66f9ca2e1d767c6",
+      "h_2e2f81bdc9.ply": "0a40463fbdbc71c5bb16d27b8a903fbee39d537cfcb32d1b5032702b6fdf1d6c",
+      "h_91fcd524a6.anm": "d995650b18c1ca8d87ccd3cc38b548b0981d2d1f13b4a48b3c8b7bdead4a17e9",
+      "h_bf4e946817.ply": "c499b747cc752cd6a273b587b28f9e5ca22598711827bc439bb3e1757d46af65",
+      "h_105da0c948.ply": "748416fb64c16011c60cc92d9f5eafeffd0c1816da0e49de1d1132ae7327b367",
+      "h_b299b8cbb9.ply": "58dc90126af7db77352d0f24c9a3a3aaa4f8fa15fbf047d8c5f1b24af60ce59c",
+      "h_241814387a.mtl": "8170467cf56f366fcdd0b9bf257d6b6feb8844e6b060e68d0232ca145609647d",
+      "h_fd8044deb6.ply": "8b38689b0a14a7bab78faa4fa0867e2f6246f5aa2e90c5ed4b1f987e193612cd",
+      "h_1fa3ff2520.ply": "77ede1d5e3063c7d55110b189ff3234095edd955c682ceb3cf33ca0d352f6c8d",
+      "h_b41a5db7dd.mtl": "742eaa24eb8b9b1964a4d71e24e731a94a30eec99e500ee468a9286652c54f37",
+      "h_253fc37720.mtl": "da56062c53ff46dc6cb16750a716c9dd1a63cae5c5a27fac504c8025b5a93894",
+      "h_598ecb8923.ply": "c0eae721126b562688cc466bfa551de002a90e3ea743480636eedaf6b02740b5",
+      "h_934c9a3a2b.ply": "77bd743ea1e85959976b3474aa1e3772a5cb96e96b3067591cdd84f12b3c8c09",
+      "h_253504fd85.ply": "8c6dc7f34417a88639f76f5be817d511428a0310ac07cce9306a8c9f993097e6",
+      "h_50276de977.mtl": "4cc761ea8a4b05bde39c920231242959ced4af33f6018f01aa8956169df4d46d",
+      "h_7296cfa5f7.ply": "b74c75d6347f912d16d03f004dde1d8c6ed55fdaae93fe74d7da5652d24cd67b",
+      "h_87c78bbba6.ply": "e9507d581429f854c1d46ee52f5d24defa62b41ef35caf4967a802b0c8a23951",
+      "h_5ae32d5314.ply": "2b9726a00be6f8d8d51daa5fea5892e987d88b1c43502ff9ef7137b71508ff09",
+      "h_18ec80e942.ply": "91cf9db165cafeeb19c79663f2613bc11f6372991c10dfd912f3a4c0b6ea55fc",
+      "h_218b36c7ab.ply": "9abefa015d26d6f365b71915ef1d5258d9e2b321826c7596d7db68b059ef59fc",
+      "h_ff3cf1ba7e.ply": "361b1368e7209a17b4262b2a13c40cd0f05a66101cb43f74d7e13d6276266c4c",
+      "h_f5fad5498d.ply": "bb576fa82059cf376227574b74cf170bd11c22847b58516881e6b3efe6057429",
+      "h_1ceab0bae2.ply": "c3e7c7220d3ae678f54477adc38acf6d748ad78b95009a7338cbec1ff0d9cfdf",
+      "h_9e4b8845cc.ply": "eee73873f3b00b28db5baffd2761fd948bb9df8ea71134a04e7a76d69942f022",
+      "h_3a13968371.ply": "b06606682e814a0741e4f685c1f018586fa9318d35a7833fdaecb24ebdbe61e6",
+      "h_14a6fce339.ply": "d72d398064c373fc4fe0c46dec50ff3028830834492a3b9b678e497dd4dedd2f",
+      "h_0627bb5335.ply": "44214b19bc4bd91097aaca212f9ee09e69c03f4da1e96224859d99c5d23ed795",
+      "h_ddf5031178.ply": "441a45a92a6c25f390fb59574849558b19c60d81da931d592ff289ba48a1395f",
+      "h_e38e1f1a67.ply": "9c717d6bdefa27abf25b7f9ae8a94fd3d44305efa2dca83e8bb0b715861792c4",
+      "h_9006b27dbd.ply": "ddcd05209659819e8a76cf3d878a6df62b23b7ba0e5858fb3265a8744afc7d4d",
+      "h_a6d13ddb95.ply": "d82bf1be5c1f3422e4031fd73e2d0adcbec564ff0310a3615c889091c580a700",
+      "h_69229a7c8f.ply": "24715122e95366a50e7a98b5ca702f1f36a314835527f45aab2f9bca89d5d800",
+      "h_29de698e86.ply": "59a1dd630f52d1d71b48132ae144cb8ad3b5a4b58eac6f58578c1b0c34d4c1b8",
+      "h_70225b418a.ply": "0412c38b63b7225bc329c93c21bf71ace9f53f8a3b3c61883bd6e7f37aba9773",
+      "h_37419e4ac0.ply": "0372f27e2bff80dc2ca4e509fb667ea1f0e7c6b19df916a192ef5cd8d7f50a62",
+      "h_54099dd8af.ply": "76a12bb1ebbd62f3e8aa7ffe027d4fe87bba4377b87c34d7b297cefa02f383d3",
+      "h_ab2f1b5340.ply": "5a449872f354dd9f6d1823256256f97ac55a927d9137fbaea24f2464d7e155ba",
+      "h_675535d2ce.mtl": "979f55a2adf75a64457bd80fa64474b04020401d8f8cbdc79f404a7baedd9402",
+      "h_c80815ca38.ply": "9f3b0d2b16c6319511b16d70ab4e5d243ee033d32200f7e47e4acfd7a6514866",
+      "h_a1263226cd.ply": "0cf77aac0451a2d16af5955699522bd5941c316ee47119e7b4b90dbee246a7a7",
+      "h_621624d989.ply": "25f06b91ce8950b3eb2373fa380474925fdc41917f4b2e1e8445f2feefeebc5d",
+      "h_9d23645fb0.ply": "7444907fc29361b2857a87f32ac448b69f534db8ea51b67045fa5ee8a6aeb49f",
+      "h_9e3d57e595.ply": "437eadb3eccfba2752cdf682e061866a2a5627eef96d4e47ccda3eccfc8a9129",
+      "h_b358f8580e.ply": "63654f2afd91975b879cb1c203be84051fe2f1e5e8ca81176e2b8587c3b2f443",
+      "h_438bd497b4.ply": "b201a0b3ecc80760386297de63c7ca555cab978a67d5f53274a2910f8ffd3d2c",
+      "h_50b8db178b.ply": "f5f30bccd764f57ed0da125ab72b949bd781d9d84e0a827ae02b74512fc667df",
+      "h_8a33c93827.vol": "0b8d57ad0269c56f0071f9c68279e9ff94eb0b11f0509634d02b88659fb50228",
+      "h_3a5213c09f.vol": "43bff78ed5061ecc0a26065f870568f944043dcd5823128984504aa1e3060bad",
+      "h_cb3eecdab4.vol": "d5ba9bdc426536ee483ed414eb19542b76e116fa34badeb165a114da507cbeb0",
+      "h_1f79158d71.vol": "638e78177406e1b73f09674302aae8b4a251dfa723827f2f1f9efc1e00abd769",
+      "h_ab5e63e1b3.vol": "2e843b5f65cfbdb02a0631a75530eeaa6d6ae9db8f93313100f5edca58332870",
+      "h_4836ef2356.vol": "f65120172d9a7ed74120308ee87762b32960c1123fc87066de00dd62ad1f56dc",
+      "h_ab28f307e8.vol": "04476c1c154a3ad34d29c6f3b60b135c5808613bd5c74074d25bd502ab916700",
+      "h_d1a0c65b66.vol": "87dcdddc56cf216d630e991cc0caba549c29f1fe37b4d99857b1d0a72186560e",
+      "h_9e8d83b8a3.vol": "62a4282b989c9ea8339709d02381d5c3abe9636fa8b1305e48a5f7b3e4dbcffc",
+      "h_79357888ec.vol": "81211c06ece6de8b8214e4f4dc5f6ac0b8c94cb32b8201b30d0d0ab43246b058",
+      "h_748740a187.vol": "1ffab76b36badf1d7a88a17e12951564cc156b79fc955be9f8311d8197351440",
+      "h_d311497610.vol": "20f0887275e775ae7526ac30a078e8bbf03f24e46ba017fb40b4ed0700881959",
+      "h_5839b457e1.vol": "3c3a30a040a7c1e467fc0ccf4c92d3836642d5172f45394e13a7eff4d9e494a2",
+      "h_190f8db7d5.vol": "c14a06584286abed06d04c64aabc79ededeeee406ad17d37dd8d053f61aa2606",
+      "cw_plate_6ce1c699e4.ply": "bb73979ca83c3095057a1f5bfe3ac881cf0950d59ef0ece8c8e1da04fec0814d",
+      "cw_plate_steel.dds": "101b065aee1bacc66646a2fece222f9d03b2a0bbbc2d8bceaa564365a886c36f",
+      "cw_plate_steel.mtl": "4cc26e2f1a9efe398801ea34dfc1bba4fe1be2afaca40ae5da4b6c3e62ad8aa4",
+      "cw_plate_db90f23d70.ply": "b2abfc7c2e403c7da7bb6676051310e81722e603ac50a5f9c416cb37b7cacf98",
+      "cw_plate_5fc4a41f04.ply": "aad887e4f2bba480f3a1a11d5e6a5feac8442d9a86ed1a0e9220ed0bad6e819d",
+      "cw_plate_df55e75b86.ply": "c0f2896591d90c9e1b32e31acca48f0f9b4d1c0867bf46a4b084f47e02047e82",
+      "hx_be8b4c6030.anm": "129c5688e48b5c008adaf2881b1a85d959afe0050262ecf92e0a2bffd393c710",
+      "hx_749635b27e.mtl": "80fc5788ed316931b04c0ce38163a4c3473ca0bc9363158c53e034492c41858e",
+      "hx_d25727728c.ply": "e52f0404e9e24ba9fce2125851e71cdf9c61db194e05e21c9b6bd2770c5694ff",
+      "hx_e8d0ae391a.anm": "ed1e14c09f1cab917803898dc55bae73f14022d1ba7b03ddd3297ed45e57c167",
+      "hx_5e7dc38e3a.ply": "57ccbf8c59ece0d1f47a925190abd61733544c9c8c70d1a90f95151628985e01",
+      "hx_5f8cbe46a8.ply": "ab65d9b308824e66e57ef16a7e5cdb5ab824dee436c7bf025c23ace2d026e8d8",
+      "hx_a415f7c030.ply": "e55fac142d1c4c9b937d459f12f7120411b7e49f9dd9ec75763daa1180fd1b00",
+      "hx_27db70f7c8.ply": "da687c9c6e3210a74394475483f867d0bb314f51758ec9ad2f5172708468a695",
+      "hx_2f8e7bd36e.ply": "718720b5dbe36853b2809b10029e0a7a501acb687c3f60da1e84074c106bcd71",
+      "hx_bc487647af.mtl": "6f02d7d84bc7d673c954aead9a1d544a93d8c62d5dd84ec6e6525a255b1f9514",
+      "hx_74f47e54ef.ply": "3d1949fb904dc75a7274b17c47a28cafdfebf6ff0ac0c2b53e4585097544ac2b",
+      "hx_f46f2d5dcb.ply": "9e59b21ec7a8ed8b4a71c1e1025f523d7193943b809693b07c4ca5fabc69278a",
+      "hx_20403ebd25.ply": "0977c53f9b6cad3844de40b1e227df277e7378740a1c9e769cb6eaa31b93687f",
+      "hx_8e3b9e8594.ply": "da154ddaf0ee8c06306690d8dbf1b2d225cb8c5e11aa32e14df9b3e25d280845",
+      "hx_10195d85e9.ply": "24a91a1cf9f804ad1502d15b5e81472e52865b2115fc3b9e1b9da49f5b3dcd3d",
+      "hx_7e141926ac.ply": "59eb407cf7f0f8add9c9934955eb343bf391f38dd84bec340dab2813e733f865",
+      "hx_d53a752672.ply": "9f2b84e7c5290a2a91ee4e8e494e816012d83c4b02f23f82212e0f8956d88efe",
+      "hx_08403e5bbb.ply": "5aa7427d7d62e9237c4a38b2af63f1a9c4ffaec190db5e8cea446365b6f13830",
+      "hx_700ede87a0.ply": "4db2526d4a81f28e4d52c89686a48fb97f2ed45b4d5dbc7b5824c159bcbf2548",
+      "hx_a7e1f94871.ply": "6d59b567c874e32c427b89f3ac7b95981fef11d376fe2882c4908e9627a627fa",
+      "hx_4f93f00b07.ply": "435f9cdb729a6bd80143c3d9eaae333f0b89bdbdc7886f6612c53d3141952eda",
+      "hx_5eb10c0b68.ply": "0e18b46d5e89b1c5d04352799ad7095da9d2b1b6c3dd5fb6f827bbcce57c4e08",
+      "hx_69b446917c.ply": "fe8b9903563aca8f5d9c6b5ff22c63faf047befb9fc4374de01b9494f2e2ddba",
+      "hx_d73467c957.ply": "f8637fb39725e23c725d7b342fad6088368604e58d6c52e2a82edf82caba327d",
+      "hx_8ccc0759fc.ply": "c8e5f1d62e0f0d0e50ee39725090818ae1ec0aee4972a87ca9c6983cd08d811c",
+      "hx_a9bcaa61d4.ply": "d8b28452a7df411513f57031b355adb704d919d748c05fb99dde79692dc82a50",
+      "hx_98d17dac92.anm": "2b07b2e5af98fc8ca81823189f59e75d911f6fc8200a2cc2e511eb53d07a2c23",
+      "hx_8cef485933.ply": "9ebd2042d769a4863e56e894dbbd7fe93630008c189f64edf87e721c5046e3e2",
+      "hx_3a845277a6.ply": "79f6b985a59546a5a1efa204e201a3d1e9410e9d6888a9474a1136e21e137635",
+      "hx_37df6ae842.ply": "2fa17e989a795086c110104d8cbeb3f17750fa0de3043fda7720e5e7cbaf6685",
+      "hx_0618bb8413.ply": "aacd01f10a4d2bd19906883356324127e747fe67449feeb581420baeba12ba07",
+      "hx_e2d762f6f9.ply": "0a0e36deb76146ffc9fa53c4ea7aec589956f51af607b7b68c5f637fab9496be",
+      "hx_f146343061.ply": "ea0d7eff47424e4f0bce1ea14ee3ca86eeeb82ab96cfd7575be904d90b171291",
+      "hx_1bb33348c9.mtl": "979f55a2adf75a64457bd80fa64474b04020401d8f8cbdc79f404a7baedd9402",
+      "hx_250886a565.ply": "7b36e875b7cd2435827182a8de0d907ae0580230d1720ba3209e4a12e89491eb",
+      "hx_db4ea5dae0.anm": "81147942338d20a66a8cf79d420e2c2f3b9ee023bb0edc5aefbf0fd2c54a6c01",
+      "hx_d1f62d7194.ply": "095830cb054ad6dcd057949b3c16990cd892de2662a7fb5ac4b78a90b4681194",
+      "hx_581598ddf2.ply": "04afa4bdcf12a65d9df2f1f3bea51b9e33d10b91377715a2e3acd6f239eb6ab4",
+      "hx_84ad7b6694.ply": "63d7dc71531d360c1f9ad5cafbce4925d9c783af9c10a2f0aefada7ac838ce4d",
+      "hx_7a3398c8e0.ply": "9f8afd5212b5cc070a519e1b23fc10fb44bb4bdf85f45cece53c70cd7b26d401",
+      "hx_cfa989e16e.ply": "be06063d3195c15cac5ec14c0eb1a94c7895c29f397c6ba7f2ef20968b3950e8",
+      "hx_47149c4020.ply": "a39dc0fbbb9ef7b90b8198b917946458770bf382d0fc20435636e6b3648091d0",
+      "hx_6aa5f9cbec.ply": "d73f0112553334a9acc1f2e329b922d9bdb368465571e07c718f08fbe2e0cc09",
+      "mw_c7d0087c5df3_x.mdl": "ab8593358d9fcd571867dd4a5cc5784970f2afa849fe2bf1c0fcfa6bb4c2fcd6",
+      "mw_c7d0087c5df3_x.def": "18e29d6103a7ccbb44028136dbebed5a712d3495519e51f0bb9df89421f49cb4",
+      "hxx_53a189e1f0.mtl": "39f7d7cca155665ff09d355302ea5d8fb198b1b58c4b58c798fd80340e550458",
+      "hxx_b6aba812a5.mtl": "ac00bf4d0497d55200e19cc64f8f8ef6d8e82f1802789be70d0f35a5c8f1ff1b",
+      "hxx_06988e248c.ply": "19701fb24ea350f78360449ab2e1825691024cfc848b29fdb9d575b6a81238b6",
+      "hxx_6bd2151fdb.ply": "03ebdcb3b9bbd2007bda4a00439c38185da2c8270ba16f597637961fbe9e4683",
+      "hxx_c07dd7c58c.ply": "22c7e93a4abcf5a24d5225de2363483c5fc0b445479ec68b85bc144cfc790b3f",
+      "hxx_90e76c6aa7.ply": "82fd7f68ca97cbb390403f83229359705634ce786629077b9c38b9eb31c86bd3",
+      "hxx_2b7328823f.ply": "b2ce7975b103f162bc249f765e07850f09d73f0ddcbeb712b74dca80a60f1b3e",
+      "hxx_a3440e35b4.ply": "43eb2017d08f55e6f469463cdb1e55871bdb4e1c2112cbcdb8a700a71148326d",
+      "hxx_c45bbba12e.vol": "35abb7603700203e8617d277e5bf49d32eb137fd708e064f42ccc96eec7dd633",
+      "hxx_c996dac225.vol": "78cc55f2c7d0e2da4261b22e4014d12ef4a5f1a9ad3d4a4672c3ca3a145c1805",
+      "hxx_fbfe66b241.vol": "ece6527dd8ea7883e735bbd3aa96d195b66c9c6309854da5ea6962461f38a3a3",
+      "hxx_8a2ea9c7b6.vol": "5db22bd52f67bdca8ee5ee041c321fe2b44b612751840806475388ccfbf827e4",
+      "hxx_c3fa4bc011.vol": "d35f1a3f3daaf48d0a33b1b892aa4a797a261759de20f9c59c383c32cb890050",
+      "hxx_8ed887b157.vol": "c363b7bf9c8d10cfb5060e4d807ea31498c3eeb1d04a3487a834fbcb39711268",
+      "hxx_8d59b12bbd.vol": "3d9fd5d964c82baa73b2123faef1878b93dd9eb8915cdb5938c8f1992b2109e5",
+      "hxx_1c1c6c2dea.vol": "f6a87c78ddc9bda8cbe083a561112dae6f980d7de7148f69a926c318c1c7862b",
+      "hxx_2e54f9b647.vol": "fd21f6edbfe3ede0e1bc4ec07a237260dd496e4332e0a6dbf388978d55612e03",
+      "hxx_22f3df3711.vol": "7b184664509af12334cd646ca6577fb4aaf47cee26067c579f1b52878e31fd9d",
+      "hxx_1588960660.vol": "fde71de779eaf3d88ab61be4e6e47aae280934588a0f3d93efe82522fe38988a",
+      "mw_c7d0087c5df3_xx.mdl": "6f6e74f5cf1059fca152c03fa86c477a932ad8235aca13643716624c57267269",
+      "mw_c7d0087c5df3_xx.def": "1f6a642348757d53d386bfa9b54187ec23851b0db44ca71a5a1443ee16215654",
+      "mw_c7d0087c5df3.mdl": "50881e0baefcc649eb7a71f9c57522cfc5f569368bc1e01bf8c01191dd9369fd",
+      "mw_c7d0087c5df3.def": "8bc473339b5f7444a507bc86ba4b079e9a40f4ee60f359df7890fe4b73726b04"
+    },
+    "draft_steps": [],
+    "draft_frames": {},
+    "draft_module_roots": {}
+  },
+  "diagnostics": [
+    {
+      "code": "extra_armor_runtime_gate",
+      "level": "warning",
+      "message": "Native spatial armor volumes exported; penetration, damage and persistence require battle acceptance."
+    }
+  ],
+  "ready_for_campaign": true,
+  "runtime_verified": false,
+  "tool_version": "0.12.12"
+}

@@ -2,23 +2,19 @@
 	
 	
 	{score_factor 0.05}
-	{tags "conquest conquestonly usa late can eng fin ger pol rus early mid"}
+	{tags "conquest conquestonly late"}
 	{charge {delay 0}{interval 0}}
 	{cw 6}
 	{cp 25}
 	{research_stage 1}
 	{research_stage_max 99}
 	{squad_cost_factor 1}
-	{round_multiple 1}
+	{round_multiple 5.0}
 	{level 1}
 	{button "vehicles"}
 
 	{content "* ( mp/usa/late/tankman:5 mp/usa/late/tank_commander:1 )"}
 	{button "vehicles"}
 
-	{cost 585} ;// +30 for crew
-
-{not_for_player_sale 0}
-
-{not_for_sale 0}
+	{cost 430} ;// +30 for crew
 }

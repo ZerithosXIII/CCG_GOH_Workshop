@@ -1,0 +1,11 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "desc/entity/mw_f7e21792bb12"
+msgid "T-74"
+msgstr ""
+
+msgctxt "desc/squad/mw_f7e21792bb12"
+msgid "T-74"
+msgstr ""

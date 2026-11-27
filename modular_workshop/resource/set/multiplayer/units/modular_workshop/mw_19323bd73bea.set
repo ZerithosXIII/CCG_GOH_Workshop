@@ -16,7 +16,7 @@
 	{content "* ( mp/usa/mid/vehicle_crew:3 mp/usa/mid/vehicle_com:1 )"}
 	{button "vehicles"}
 
-	{cost 540}
+	{cost 500}
 
 {not_for_player_sale 0}
 

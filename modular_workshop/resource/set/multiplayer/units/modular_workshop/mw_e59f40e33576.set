@@ -16,7 +16,7 @@
 	{content "* ( mp/usa/late/tankman_m3:4 mp/usa/late/tank_com_m3:1 )"}
 	{button "vehicles"}
 
-	{cost 580} ;// +25 for crew
+	{cost 550} ;// +25 for crew
 
 {not_for_player_sale 0}
 
