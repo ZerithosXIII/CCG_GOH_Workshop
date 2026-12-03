@@ -1,0 +1,948 @@
+{game_entity
+	(include "/properties/tank.ext")
+	(include "/properties/selection/vehicle.inc" scale(1.1))
+	{props "td" "medium"   "shell_eject"  "shield"  "ammo_open_top_turret" "sq_at_gun" "vision_lev04" "muzzle_75mm_76mm_sides"}
+	
+	
+	
+	
+	
+	{extension "mw_c108107c9b08.mdl"}
+
+
+
+	
+("shield_track" args "armor1" 20)
+
+("shield_track" args "armor2" 20)
+
+("shield_track" args "detail11" 15)
+
+("shield_track" args "detail12" 15)
+
+("shield_track" args "detail13" 15)
+
+("shield_track" args "detail14" 15)
+
+("shield_track" args "detail15" 15)
+
+("shield_track" args "detail16" 15)
+
+("ammo" args "ammo1")
+
+("ammo" args "ammo2")
+
+("fuel" args "fuel1")
+
+("fuel" args "fuel2")
+
+("transmission" args "transmission")
+
+{volume "body1"			;upper
+		{thickness 19
+			{front 38}
+			{rear 5}
+		}
+		{able {holed}}
+	}
+
+{volume "body2"			;lower
+		{thickness 25.4
+			{front 50.8}
+			{rear 5}
+			{bottom 12.7}
+		}
+	}
+
+{volume "body3"			;transmission
+		{thickness 38.1
+			{front 50.8}
+			{rear 5}
+			{bottom 12.7}
+		}
+		{CastSteel 0.8063}
+	}
+
+{volume "engine1"		; upper
+		{thickness 19
+			{front 5}
+			{top 10}
+		}
+	}
+
+{volume "engine2"		; lower
+		{thickness 25.4
+			{front 5}
+			{top 8}
+			{bottom 12.7}
+		}
+	}
+
+{volume "armor4"		; sideskirt
+		{thickness 5}
+	}
+
+{volume "armor5"		; sideskirt
+		{thickness 5}
+	}
+
+{volume "armor6"		; sideskirt
+		{thickness 5}
+	}
+
+("gun" repair(30) thickness(25))
+
+("shield" args "detail3" 20)
+
+("shield" args "detail4" 20)
+
+{volume "turret1"
+		{thickness 63.7
+			{front 101.4}
+			{top 20}
+			{bottom 19}
+			{rear 56.7}
+		}
+		{CastSteel 0.85} ;// layered armor array ~60,53mm effective s,r
+		{able {holed}}
+	}
+
+{volume "turret2"
+		{thickness 44}
+	}
+
+{volume "turret3" 	;\\ Mantlet
+		{thickness 88.9}
+	}
+
+{volume "turret4" ;// volume for top turret armor as its not layered armor
+		{thickness 63.7
+			{front 101.4}
+			{top 20}
+			{bottom 19}
+			{rear 56.7}
+		}
+	}
+
+{volume "turret5" 	;// front turret armor
+		{thickness 101.4}
+		{CastSteel 0.76} ;// layered armor array 12.7+64+25.4mm = ~91.2mm effective
+		{able {holed}}
+	}
+
+{volume "module_armor5" 	;\\ Boxes
+		{thickness 6}
+	}
+
+{volume "module_armor6"	;\\ Boxes
+		{thickness 6}
+	}
+
+{volume "module_hole1"
+{able clear {hole}}
+
+{density 0}
+}
+
+{volume "module_gun"
+{component "gun"}
+
+{tags "no_target" "gun"}
+
+{thickness 25}
+
+{able {Contact 0} {Visible 0} {Obstacle 0} {nolook 1}}
+}
+
+{volume "mantlet"
+		{thickness 75}
+		{CastSteel 0.8063}
+		{tags "armor"}
+	}
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	;SDL
+	
+	; armor notes
+	; tracks and wheels 15mm
+	; gun 15mm
+	; spare tracks 15mm
+	; 
+
+	("tank_medium_tier2")
+	
+
+	("tracks" repair(30) thickness(20))
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	{targetclass "tank_medium"}
+	{targetSelector "tank_medium"}
+	{patherId "m10_gmc"}
+	
+	{extender "enumerator"
+		{digit_folder "us2"}
+	}
+
+	{boarder
+		{anm "driver"
+			{forward {begin "board_tank_left"} {base "open_driver"}}
+			{reverse {end "emit_tank_1_hold"} {base "open_driver"}}
+		}
+		{anm "co_driver"
+			{forward {begin "board_tank_right"} {base "open_co_driver"}}
+			{reverse {end "emit_tank_1_hold"} {base "open_co_driver"}}
+		}
+		{anm "left"
+			{forward {begin "board_tank_left"} {end "m10_gmc_top_mgunner"}}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+		{anm "right"
+			{forward {begin "board_tank_right"} {end "m10_gmc_top_mgunner"}}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+		{anm "gunner_l"
+			{forward {begin "board_tank_left"} {end "seat_m10_gunner"}}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+		{anm "gunner_r"
+			{forward {begin "board_tank_right"} {end "seat_m10_gunner"}}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+		{anm "charger_l"
+			{forward {begin "board_tank_left"} {end "seat_m18_charger"}}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+		{anm "charger_r"
+			{forward {begin "board_tank_right"} {end "seat_m18_charger"}}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+		{anm "charger2_l"
+			{forward {begin "board_tank_left"} {end "seat_m10_commander"}}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+		{anm "charger2_r"
+			{forward {begin "board_tank_right"} {end "seat_m10_commander"}}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+		{anm "armor1"
+			{forward {begin "board_HighArmor"} {end "pose_seat_armor_1"}}
+			{reverse {end "emit_tank_2"}}
+		}
+	}
+
+	
+
+{boarder
+		{door "emit0"}
+		{door "emit2"}
+		{door "emit3"}
+		
+		
+		
+	}
+	
+
+{boarder
+		{door "emit2"}
+		{door "emit3"}
+		
+		
+	}
+	
+
+{boarder
+		{door "emit2"}
+		{door "emit3"}
+		
+		
+	}
+	
+
+{boarder
+		{door "emit2"}
+		{door "emit3"}
+		
+		
+	}
+	
+
+{boarder
+		{door "emit1"}
+		{door "emit2"}
+		;{door "emit3"}
+		
+		
+		;{link "emit3" "commander" {anm "right"} {forward putoff} {reverse puton}}
+	}
+
+	{boarder
+		{door "emit0"}
+		{door "emit2"}
+		{door "emit3"}
+		
+		
+		
+	}
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		
+		
+	}
+	
+	{boarder
+		{door "emit2"}
+		{door "emit3"}
+		
+		
+	}
+	
+	{boarder
+		{door "emit2"}
+		{door "emit3"}
+		
+		
+	}
+	
+	{boarder
+		{door "emit2"}
+		{door "emit3"}
+		
+		
+	}
+	{boarder
+		
+		
+		
+		
+		
+		{anm "armor2"
+			{forward {begin "board_lowarmor"} {end "pose_seat_cromwell4_00"}}
+			{reverse {end "emit_tank_2"}}
+		}
+		{anm "armor3"
+			{forward {begin "board_lowarmor"} {end "pose_seat_cromwell7_02"}}
+			{reverse {end "emit_tank_2"}}
+		}
+		{anm "armor4"
+			{forward {begin "board_lowarmor"} {end "pose_seat_cromwell7_03"}}
+			{reverse {end "emit_tank_2"}}
+		}
+	
+{anm "mw_crew_left"
+			{forward {begin "board_tank_left"} 
+{end "seat_m4_gunner"}
+}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+
+{anm "mw_crew_right"
+			{forward {begin "board_tank_right"} 
+{end "seat_m4_gunner"}
+}
+			{reverse {end "emit_tank_1_hold"}}
+		}
+}
+	
+{sensor
+		{visor "top"
+			{vision "human"}
+			{bone "module_turret"}
+		}
+	}
+
+	
+	
+	
+	
+	
+	
+	
+	
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		
+		
+	}
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		
+		
+	}
+	
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		
+		
+	}
+	
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		
+		
+	}
+	{boarder
+		
+		
+		{anm "armor"
+			{forward {begin "board_MiddleArmor"} {end "pose_seat_armor_2"}}
+			{reverse {end "emit_tank_1"}}
+		}
+		
+		
+	
+
+
+
+}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+	}
+	{placer
+		{place "gunner"
+			{group "crew"}
+			{visor "main"}
+		}
+	}
+	{placer
+		{place "charger"
+			{group "crew"}
+			{visor "none"}
+		}
+	}
+	{placer
+		{place "commander"
+			{group "crew"}
+			{visor "around"}
+		}
+	}
+	{placer
+		{place "gunner4"
+			{group "crew"}
+			{visor "main"}
+		}
+	}
+	{placer
+		{place "charger2"
+			{group "crew"}
+			{visor "none"}
+		}
+	}
+	{placer
+		{place "gunner3"
+			{group "crew"}
+			{visor "around"}
+		}
+	}
+	{boarder
+{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+
+{link "emit2" "driver" {anm "left"} {forward putoff} {reverse puton}}
+
+{link "emit3" "driver" {anm "right"} {forward putoff} {reverse puton}}
+}
+	{boarder
+{link "emit2" "gunner" {anm "mw_crew_left"} {forward putoff} {reverse puton}}
+
+{link "emit3" "gunner" {anm "mw_crew_right"} {forward putoff} {reverse puton}}
+}
+	{boarder
+{link "emit2" "charger" {anm "mw_crew_left"} {forward putoff} {reverse puton}}
+
+{link "emit3" "charger" {anm "mw_crew_right"} {forward putoff} {reverse puton}}
+}
+	{boarder
+{link "emit2" "commander" {anm "mw_crew_left"} {forward putoff} {reverse puton}}
+
+{link "emit3" "commander" {anm "mw_crew_right"} {forward putoff} {reverse puton}}
+}
+	{boarder
+{link "emit1" "gunner4" {anm "mw_crew_left"} {forward putoff} {reverse puton}}
+
+{link "emit2" "gunner4" {anm "mw_crew_right"} {forward putoff} {reverse puton}}
+}
+	{boarder
+{link "emit1" "charger2" {anm "mw_crew_left"} {forward putoff} {reverse puton}}
+
+{link "emit2" "charger2" {anm "mw_crew_right"} {forward putoff} {reverse puton}}
+}
+	{boarder
+{link "emit1" "gunner3" {anm "mw_crew_left"} {forward putoff} {reverse puton}}
+
+{link "emit2" "gunner3" {anm "mw_crew_right"} {forward putoff} {reverse puton}}
+}
+	{placer
+		{place "gunner2"
+			{group "passenger"}
+			{linkbone "turret"}
+			{visor "top"}
+			;{openForCrush}
+		}
+	}
+{boarder
+		{door "emit5"}
+		{door "emit7"}
+		{link "emit5" "gunner2" {anm "left"} {forward putoff} {reverse puton}}
+		{link "emit7" "gunner2" {anm "right"} {forward putoff} {reverse puton}}
+	}
+
+	("seat_human" place(seat1) bone(seat01) door(emit4) animation(armor1))
+	("seat_human" place(seat2) bone(seat02) door(emit5) animation(armor1))
+	("seat_human" place(seat3) bone(seat03) door(emit6) animation(armor1))
+	("seat_human" place(seat4) bone(seat04) door(emit7) animation(armor1))
+
+	{sensor
+		{visor "around"
+			{vision "vehicle_around"}		;// better vision than a in-closed turret 
+		}
+	}
+	
+	
+	{extender "inventory"
+		{box
+			{item "bulleteng_76 apcbc" 31}	;50 rounds 70/30% AP/HE
+			{item "bulleteng_76 he" 15}
+			{item "bulleteng_76 apds" 3}
+						; 9 boxes + 1 loaded
+			{item "satchel_charge_eng" 1}
+			;{item "no77_wp grenade" 6}
+			;{item "no36m grenade" 6}
+		
+
+
+
+
+
+
+{item "bren_mk2" filled}
+
+{item "ammo bren_mag" 572}
+
+{item "mortareng_50 wp" 30}
+
+
+
+
+
+
+
+
+
+{item "ammo mgun_ger belt" 1050}
+
+{item "geballteladung_3kg" 1}
+
+{item "nbks grenade" 6}
+
+
+
+{item "ammo mgun_rus belt" 1000}
+
+{item "bulletger_50_l42 apche" 39}
+
+{item "bulletger_50_l42 he" 50}
+
+{item "bulletger_50_l42 apcr" 9}
+
+{item "nbks grenade" 3}
+}
+	}
+	
+	{Weaponry
+		("restore_ik_time")
+		
+		
+	
+{place "gun"
+			
+			{weapon "maxim_1910_30" filling "ammo mgun_rus belt" 250}
+			
+			
+			
+			
+	 ; 	spreading depending on the speed of "body", "gun" volumes
+	{AccuracyByMotion
+		{MaxLinearSpeed 8}				;km/h
+		{ByLinearSpeed 0.4}
+		{MaxAngularSpeed 30}				;deg/s
+		{ByAngularSpeed 0.5}
+		{DisorderTime 0.6}				;s
+		{OrderTime 2}						;s
+	}
+
+
+			
+			
+		
+{foresight "module_foresight5"}
+
+{gunner "gunner"}
+
+{charger "charger"}
+}
+
+{place "gun2"
+			{RestoreIKAfterAim}
+			{weapon "50mm_kwk38" filling "bulletger_50_l42 apche" 1}
+			
+			
+				; general setting used by most vehicles
+	 ; 	spreading depending on the speed of "body", "gun" volumes
+	{AccuracyByMotion
+		{MaxLinearSpeed 10}				;km/h
+		{ByLinearSpeed 0.25}
+		{MaxAngularSpeed 8}				;deg/s
+		{ByAngularSpeed 0.35}
+		{DisorderTime 0.20}				;s
+		{OrderTime 3.0}						;s
+	}
+
+
+		
+{foresight "foresight1"}
+
+{basic}
+
+{ai_in_manual}
+
+{gunner "gunner4"}
+
+{charger "charger2 gunner3"}
+}
+
+{place "mgun2"
+			
+			{weapon "maxim_1910_30" filling "ammo mgun_rus belt" 250}
+			
+			
+			
+			
+	 ; 	spreading depending on the speed of "body", "gun" volumes
+	{AccuracyByMotion
+		{MaxLinearSpeed 8}				;km/h
+		{ByLinearSpeed 0.4}
+		{MaxAngularSpeed 30}				;deg/s
+		{ByAngularSpeed 0.5}
+		{DisorderTime 0.6}				;s
+		{OrderTime 2}						;s
+	}
+
+
+			
+			
+		
+{foresight "foresight5"}
+
+{type "coaxial"}
+
+{basic}
+
+{gunner "gunner"}
+
+{charger "charger"}
+}
+}
+
+	{mass 29600}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.3) len(0.7))
+		("mobility_tank"
+			speed(30) ;----------Max speed when fully accelerated on road, km/h.
+			reverse(30) ;---------Max speed in reverse on road, km/h.
+			traverse(32) ;-------Track traverse, per second, in degrees.
+			weight(29.6) ;--------Weight in Tonnes.
+			power(375) ;---------Engine Power, in hp.
+			track(4) ;-----------Track performance: (0,10], 10=ideal. Sluggish tanks and vehicles with narrow and non-gripping tracks have a lower performance.
+			fuel(620) ;----------Fuel capacity in Litres.
+			type(diesel) ;---------Fuel type. (diesel OR fuel)
+			range(1000) ;---------Range in km, off-road.
+		)
+	}
+	
+	
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{bone "turret"
+		("turret_medium" power_traverse(25)) ;// hydraulic drive
+	
+{limits -180 180}
+
+{speed2 45}
+}
+
+{props "with_gun"}
+
+
+
+
+
+
+
+
+
+{bone "module_turret"
+		{limits -15 12}
+		{speed2 8}
+	}
+
+{props "with_gun"}
+
+{sensor
+		{visor "main"
+			{bone "visor1"}
+		}
+		{visor "around"
+			{bone "module_turret"}
+		}
+	}
+
+{props "multi_turret"}
+
+
+
+{props "turret"}
+
+{volume "barrel1"		; Maxim
+		{thickness 6}
+	}
+
+{volume "barrel2"		; Maxim
+		{thickness 6}
+	}
+
+
+
+
+
+{volume "module_body"
+{component "body"}
+
+{tags "body"}
+}
+
+{volume "module_barrel1_1"		; Maxim
+		{thickness 6}
+	}
+
+{volume "module_barrel2"		; Maxim
+		{thickness 6}
+	}
+
+{volume "box"			; Maxim ammo
+		{thickness 6}
+	}
+
+{bone "gun_rot"
+{limits -12 20}
+
+{speed2 10}
+}
+
+{volume "module_body_1"
+{component "body"}
+
+{tags "body"}
+}
+
+{volume "mantlet1"
+		{thickness 30
+			{front 50}
+		}
+		{tags "gun"}
+		{component "gun"}
+	}
+
+{bone "module_gun_rot"
+		
+		
+	}
+
+{bone "module_gun_rot"
+{limits -8 15}
+
+{speed2 6}
+}
+
+{volume "module_mantlet"
+{component "mantlet"}
+
+{tags "mantlet"}
+}
+
+{extender "smokescreen" {cooldown 20}{itemTags "grenade nbks"}}
+
+{props "smoke"}
+}
+
+

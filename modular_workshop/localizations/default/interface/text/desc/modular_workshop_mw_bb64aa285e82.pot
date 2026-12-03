@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "desc/entity/mw_bb64aa285e82"
+msgid "APC-17 \"Combat Rectangle II\""
+msgstr ""
+
+msgctxt "desc/squad/mw_bb64aa285e82"
+msgid "APC-17 \"Combat Rectangle II\""
+msgstr ""
+
+msgctxt "crewbar/mw_rider"
+msgid "Passenger machine gunner"
+msgstr ""
+
+msgctxt "crewbar/mw_rider1"
+msgid "Passenger machine gunner"
+msgstr ""
+
+msgctxt "crewbar/mw_rider2"
+msgid "Passenger machine gunner"
+msgstr ""
+
+msgctxt "crewbar/mw_rider3"
+msgid "Passenger machine gunner"
+msgstr ""
+
+msgctxt "crewbar/mw_rider4"
+msgid "Passenger machine gunner"
+msgstr ""
+
+msgctxt "crewbar/mw_rider5"
+msgid "Passenger machine gunner"
+msgstr ""

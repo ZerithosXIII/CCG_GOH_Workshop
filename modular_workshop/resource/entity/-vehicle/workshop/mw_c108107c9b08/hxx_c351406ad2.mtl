@@ -1,0 +1,7 @@
+{material bump
+	{diffuse "$/_vehicle/eng/cromwell_7_8_xx"}
+	{bump "$/_vehicle/eng/cromwell_7_8_xx_bp"}
+	{specular "$/_vehicle/eng/cromwell_7_8_x_sp"}
+	{color "230 230 230 25"}
+	{blend test}
+}

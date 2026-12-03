@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "desc/entity/mw_931ef779635d"
+msgid "Humber Chonker"
+msgstr "Humber Chonker"
+
+msgctxt "desc/squad/mw_931ef779635d"
+msgid "Humber Chonker"
+msgstr "Humber Chonker"

@@ -23,11 +23,33 @@
       "require": [],
       "priority": 1,
       "fingerprint": "6d748fd134f8ad765ef32d5e794fb85d3d58cd73e1322cdcaa8cd2e083a93836"
+    },
+    {
+      "id": "2564361689",
+      "name": "Target, Infantry, COAX!",
+      "root": "C:\\STEAM\\steamapps\\workshop\\content\\400750\\2564361689",
+      "description": "Fixes tank priorities, tank dont switch automaticaly to HE to get rid of infatnry.",
+      "version": "cc7f1fbfcc2570f0:workshop:3336982017018198412",
+      "require": [],
+      "priority": 2,
+      "fingerprint": "d74ffcce7f46891c612704be3288e5ffce1016255c13bec91050bacfb3ff9b24"
+    },
+    {
+      "id": "3114487841",
+      "name": "Uma poi",
+      "root": "C:\\STEAM\\steamapps\\workshop\\content\\400750\\3114487841",
+      "description": "An anime mod.Replaced USSR tankman with the matikanetannhauser only. Compatible with the (acghs)tankgirl und (acghs)medic. ",
+      "version": "aff539f4eb9e2f06:workshop:6864011626489093424",
+      "require": [],
+      "priority": 3,
+      "fingerprint": "914647a7863394f7d5d490ab6ce42be529dca10e82b55d1e295477fc3a8fed26"
     }
   ],
   "source_order": [
     "vanilla",
-    "conquerklayn"
+    "conquerklayn",
+    "2564361689",
+    "3114487841"
   ],
   "recipient": {
     "id": "m18_hellcat_late",

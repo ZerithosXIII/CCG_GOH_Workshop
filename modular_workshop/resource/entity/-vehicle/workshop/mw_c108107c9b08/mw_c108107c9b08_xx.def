@@ -1,0 +1,122 @@
+{game_entity
+	(include "/properties/vehicle_xx.ext")
+	
+	
+	
+	
+	
+	{extension "mw_c108107c9b08_xx.mdl"}
+
+
+
+
+
+	{volume "body1"			;upper
+		{thickness 19
+			{top 10}
+			{rear 5}
+		}
+		{able {holed}}
+	}
+	{volume "body2"			;lower
+		{thickness 25.4
+			{front 50.8}
+			{rear 5}
+		}
+	}
+	{volume "engine1"		; upper
+		{thickness 19
+			{front 5}
+			{top 10}
+		}
+	}
+	{volume "engine2"		; lower
+		{thickness 12.7
+			{front 5}
+			{top 8}
+		}
+	}
+	
+	
+	
+	
+	
+	{volume "armor1"		; 
+		{thickness 20}
+	}
+	{volume "armor2"		; 
+		{thickness 20}
+	}
+	{volume "detail11"		; 
+		{thickness 20}
+	}
+	{volume "detail12"		; 
+		{thickness 20}
+	}
+	{volume "detail13"		; 
+		{thickness 20}
+	}
+	{volume "detail14"		; 
+		{thickness 20}
+	}
+	{volume "detail15"		; 
+		{thickness 20}
+	}
+	{volume "detail16"		; 
+		{thickness 20}
+	}
+	{volume "armor4"		; sideskirt
+		{thickness 5}
+	}
+	{volume "armor5"		; sideskirt
+		{thickness 5}
+	}
+	{volume "armor6"		; sideskirt
+		{thickness 5}
+	}
+	
+	
+	
+	
+	("tracks" thickness(20))
+
+{volume "turret1"
+		{thickness 51
+			{front 101.4}
+			{top 20}
+			{bottom 19}
+			{rear 44}
+		}
+		{able {holed}}
+	}
+
+{volume "turret2"
+		{thickness 44}
+	}
+
+{volume "turret3" 	;\\ Mantlet
+		{thickness 88.9}
+	}
+
+{volume "barrel1"
+		{thickness 20}
+	}
+
+{volume "breech"
+		{thickness 10}
+	}
+
+{volume "module_part1" 	;\\ Boxes
+		{thickness 6}
+	}
+
+{volume "module_part2"	;\\ Boxes
+		{thickness 6}
+	}
+
+{volume "module_hole1"
+{able clear {hole}}
+
+{density 0}
+}
+}

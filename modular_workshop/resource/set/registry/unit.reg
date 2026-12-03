@@ -2552,8 +2552,20 @@
 		{vehicle_view "yag10_29k"}
 	}
 
+{"mw_0ef04b0ad273"
+		{vehicle_view "m5a1_stuart_late"}
+	}
+
+{"mw_112fa0081c21"
+		{vehicle_view "stuart5"}
+	}
+
 {"mw_11d995df9c18"
 		{vehicle_view "m5a1_stuart_late"}
+	}
+
+{"mw_19323bd73bea"
+		{vehicle_view "m8_greyhound"}
 	}
 
 {"mw_216206709f0f"
@@ -2564,12 +2576,20 @@
 		{vehicle_view "is1_43"}
 	}
 
+{"mw_292cb7fb75bd"
+		{vehicle_view "m4_75_late"}
+	}
+
 {"mw_314a4d507791"
 		{vehicle_view "t35"}
 	}
 
 {"mw_3276e59f8199"
 		{vehicle_view "m18_hellcat_late"}
+	}
+
+{"mw_3609a9ce7ec0"
+		{vehicle_view "m8_hmc"}
 	}
 
 {"mw_4ab2bb47016f"
@@ -2580,52 +2600,16 @@
 		{vehicle_view "t35"}
 	}
 
-{"mw_e0dcc79a529a"
-		{vehicle_view "m18_hellcat_late"}
-	}
-
-{"mw_e5ee481f8031"
-		{vehicle_view "m5a1_stuart_late"}
-	}
-
-{"mw_73a931382412"
-		{vehicle_view "t34_85"}
-	}
-
-{"mw_c7d0087c5df3"
-		{vehicle_view "t70"}
-	}
-
-{"mw_f7e21792bb12"
-		{vehicle_view "t70"}
-	}
-
-{"mw_0ef04b0ad273"
-		{vehicle_view "m5a1_stuart_late"}
-	}
-
-{"mw_112fa0081c21"
-		{vehicle_view "stuart5"}
-	}
-
-{"mw_19323bd73bea"
-		{vehicle_view "m8_greyhound"}
-	}
-
-{"mw_292cb7fb75bd"
-		{vehicle_view "m4_75_late"}
-	}
-
-{"mw_3609a9ce7ec0"
-		{vehicle_view "m8_hmc"}
-	}
-
 {"mw_525623e71a54"
 		{vehicle_view "su76"}
 	}
 
 {"mw_696ec999ad5f"
 		{vehicle_view "m5a1_stuart_late"}
+	}
+
+{"mw_73a931382412"
+		{vehicle_view "t34_85"}
 	}
 
 {"mw_781c6fcf0720"
@@ -2648,7 +2632,35 @@
 		{vehicle_view "m5a1_stuart_late"}
 	}
 
+{"mw_c7d0087c5df3"
+		{vehicle_view "t70"}
+	}
+
+{"mw_e0dcc79a529a"
+		{vehicle_view "m18_hellcat_late"}
+	}
+
 {"mw_e59f40e33576"
 		{vehicle_view "m5a1_stuart_late"}
+	}
+
+{"mw_e5ee481f8031"
+		{vehicle_view "m5a1_stuart_late"}
+	}
+
+{"mw_f7e21792bb12"
+		{vehicle_view "t70"}
+	}
+
+{"mw_c108107c9b08"
+		{vehicle_view "achilles_mk2"}
+	}
+
+{"mw_931ef779635d"
+		{vehicle_view "humber_mk4"}
+	}
+
+{"mw_bb64aa285e82"
+		{vehicle_view "m5_halftrack"}
 	}
 }

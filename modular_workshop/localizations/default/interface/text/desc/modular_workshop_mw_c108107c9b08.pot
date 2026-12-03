@@ -1,0 +1,11 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "desc/entity/mw_c108107c9b08"
+msgid "CT1 Guardian Early"
+msgstr ""
+
+msgctxt "desc/squad/mw_c108107c9b08"
+msgid "CT1 Guardian Early"
+msgstr ""
