@@ -1,0 +1,24 @@
+{"mw_c68d61c1f8b9"
+	
+	
+	{score_factor 0.05}
+	{tags "conquest conquestonly eng late can fin ger pol rus usa early mid"}
+	{charge {delay 0}{interval 0}}
+	{cw 6}
+	{cp 30}
+	{research_stage 1}
+	{research_stage_max 99}
+	{squad_cost_factor 1}
+	{round_multiple 1}
+	{level 1}
+	{button "vehicles"}
+
+	{content "* ( mp/eng/late/tankman:6 mp/eng/late/tank_commander:1 )"}
+	{button "vehicles"}
+
+	{cost 500}
+
+{not_for_player_sale 0}
+
+{not_for_sale 0}
+}

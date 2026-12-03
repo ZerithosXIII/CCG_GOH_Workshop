@@ -2663,4 +2663,12 @@
 {"mw_bb64aa285e82"
 		{vehicle_view "m5_halftrack"}
 	}
+
+{"mw_88eb6b768d05"
+		{vehicle_view "wolverine_mk1"}
+	}
+
+{"mw_c68d61c1f8b9"
+		{vehicle_view "wolverine_mk1"}
+	}
 }

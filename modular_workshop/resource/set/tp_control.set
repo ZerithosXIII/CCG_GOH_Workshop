@@ -2206,6 +2206,78 @@
 				{no_rim_light}
 			}
 		}
+
+{"mw_88eb6b768d05" ; 
+	{clip
+		{viewMin		-10}	; camera rotate upward limit (looking down)
+		{viewMax		30 }	; camera rotate downward limit (looking up)
+		{distanceMin	1}		; camera min distance from object. value / 20 = meters
+		{distanceMax	350}	; camera max distance from object. value / 20 = meters
+	}
+	{level ;0
+		{linkBone "turret"}
+		{faroffset 0 -6.5 35}
+		{nearoffset -60 -6.5 22}
+		{camera "zoom1"}
+		;{hide_hitmarker 1}
+		{blur_strength 2}
+		{disable_fow 0}
+		{no_grain}
+	}
+	
+
+{level ;1
+		{zoom}
+		{vision_modes_active}
+		{linkBone "cw_scope_1"}
+		{vignette "/texture/common/environment/lens_effects/zoom_vignette_infantry_01"}
+		{blur_mask "/texture/common/environment/lens_effects/zoom_vignette_infantry_01_mask"}
+		{distance 30}
+		{distanceSet 0}
+		{delta 0}
+		{offset -15 8 9}
+		{camera "zoom1.5"}
+		{blur_strength 10}
+		{no_grain}
+		{no_rim_light}
+	}
+}
+
+{"mw_c68d61c1f8b9" ; 
+	{clip
+		{viewMin		-10}	; camera rotate upward limit (looking down)
+		{viewMax		30 }	; camera rotate downward limit (looking up)
+		{distanceMin	1}		; camera min distance from object. value / 20 = meters
+		{distanceMax	350}	; camera max distance from object. value / 20 = meters
+	}
+	{level ;0
+		{linkBone "turret"}
+		{faroffset 0 -6.5 35}
+		{nearoffset -60 -6.5 22}
+		{camera "zoom1"}
+		;{hide_hitmarker 1}
+		{blur_strength 2}
+		{disable_fow 0}
+		{no_grain}
+	}
+	
+
+{level ;1
+		{zoom}
+		{vision_modes_active}
+		{linkBone "cw_scope_1"}
+		{vignette "/texture/common/environment/lens_effects/zoom_vignette_infantry_01"}
+		{blur_mask "/texture/common/environment/lens_effects/zoom_vignette_infantry_01_mask"}
+		{distance 30}
+		{distanceSet 0}
+		{delta 0}
+		{offset -15 8 9}
+		{camera "zoom1.5"}
+		{blur_strength 10}
+		{no_grain}
+		{no_rim_light}
+	}
+}
 }
 	{human
 		;{disabled}
