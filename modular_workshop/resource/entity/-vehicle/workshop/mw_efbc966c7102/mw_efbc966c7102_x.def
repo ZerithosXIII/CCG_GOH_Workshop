@@ -1,0 +1,33 @@
+{game_entity
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	{extension "mw_efbc966c7102_x.mdl"}
+
+
+
+
+
+
+
+
+
+
+
+ {rimlight}
+	{volume "wheelleft1"
+		{able {obstacle 0}}
+	}
+	{volume "wheelright1"
+		{able {obstacle 0}}
+	}
+}

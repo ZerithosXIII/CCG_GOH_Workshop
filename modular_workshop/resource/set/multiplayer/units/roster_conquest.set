@@ -87,9 +87,15 @@
 
 (include "modular_workshop/mw_931ef779635d.set")
 
-(include "modular_workshop/mw_bb64aa285e82.set")
-
 (include "modular_workshop/mw_88eb6b768d05.set")
 
 (include "modular_workshop/mw_c68d61c1f8b9.set")
+
+(include "modular_workshop/mw_efbc966c7102.set")
+
+(include "modular_workshop/mw_bb64aa285e82.set")
+
+(include "modular_workshop/mw_c256f69895ee.set")
+
+(include "modular_workshop/mw_b8971cd17adb.set")
 }

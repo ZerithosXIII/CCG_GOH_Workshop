@@ -1,0 +1,24 @@
+{"mw_b8971cd17adb"
+	
+	
+	{score_factor 0.05}
+	{tags "conquest conquestonly usa mid can eng fin ger pol rus early late"}
+	{charge {delay 0}{interval 0}}
+	{cw 2}
+	{cp 20}
+	{research_stage 1}
+	{research_stage_max 99}
+	{squad_cost_factor 1}
+	{round_multiple 1}
+	{level 1}
+	{button "vehicles"}
+
+	{content "* ( mp/usa/mid/vehicle_crew_m1:4 mp/usa/mid/vehicle_com:1 )"}
+	{button "vehicles"}
+
+	{cost 800}
+
+{not_for_player_sale 0}
+
+{not_for_sale 0}
+}

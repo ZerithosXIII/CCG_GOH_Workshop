@@ -1,0 +1,11 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "desc/entity/mw_efbc966c7102"
+msgid "APC-17 \"Combat Rectangle II\""
+msgstr ""
+
+msgctxt "desc/squad/mw_efbc966c7102"
+msgid "APC-17 \"Combat Rectangle II\""
+msgstr ""

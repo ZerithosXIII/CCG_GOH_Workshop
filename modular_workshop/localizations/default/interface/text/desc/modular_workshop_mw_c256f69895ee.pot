@@ -1,0 +1,11 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "desc/entity/mw_c256f69895ee"
+msgid "IFV-16 \"Butterstick\""
+msgstr ""
+
+msgctxt "desc/squad/mw_c256f69895ee"
+msgid "IFV-16 \"Butterstick\""
+msgstr ""

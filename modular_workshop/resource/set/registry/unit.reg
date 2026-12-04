@@ -2660,15 +2660,27 @@
 		{vehicle_view "humber_mk4"}
 	}
 
-{"mw_bb64aa285e82"
-		{vehicle_view "m5_halftrack"}
-	}
-
 {"mw_88eb6b768d05"
 		{vehicle_view "wolverine_mk1"}
 	}
 
 {"mw_c68d61c1f8b9"
 		{vehicle_view "wolverine_mk1"}
+	}
+
+{"mw_efbc966c7102"
+		{vehicle_view "m5_halftrack"}
+	}
+
+{"mw_bb64aa285e82"
+		{vehicle_view "m5_halftrack"}
+	}
+
+{"mw_c256f69895ee"
+		{vehicle_view "m5_halftrack"}
+	}
+
+{"mw_b8971cd17adb"
+		{vehicle_view "t19_hmc"}
 	}
 }
